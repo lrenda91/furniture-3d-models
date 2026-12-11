@@ -1,0 +1,11 @@
+{
+  "name": "furniture-3d-models",
+  "private": true,
+  "scripts": {
+    "validate:metadata": "node scripts/validate-model-metadata.mjs"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}

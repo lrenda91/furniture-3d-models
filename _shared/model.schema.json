@@ -120,7 +120,7 @@
     "variant": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "name", "dimensions", "materialIds", "geometry", "assessment"],
+      "required": ["id", "name", "dimensions", "materialIds", "geometry"],
       "properties": {
         "id": { "$ref": "#/definitions/id" },
         "name": { "$ref": "#/definitions/nonEmptyString" },
@@ -142,29 +142,8 @@
           "uniqueItems": true,
           "items": { "$ref": "#/definitions/id" }
         },
-        "geometry": { "$ref": "#/definitions/geometry" },
-        "assessment": {
-          "description": "An extraction decision, not a guarantee of build readiness or accuracy.",
-          "type": "object",
-          "additionalProperties": false,
-          "required": ["status", "warnings"],
-          "properties": {
-            "status": { "enum": ["ready", "review", "blocked"] },
-            "warnings": { "type": "array", "items": { "$ref": "#/definitions/nonEmptyString" } }
-          }
-        }
-      },
-      "allOf": [
-        {
-          "if": { "properties": { "assessment": { "type": "object", "properties": { "status": { "const": "ready" } }, "required": ["status"] } }, "required": ["assessment"] },
-          "then": {
-            "properties": {
-              "dimensions": { "type": "object", "properties": { "width": { "type": "number" }, "height": { "type": "number" }, "depth": { "type": "number" } } },
-              "geometry": { "not": { "type": "object", "properties": { "kind": { "const": "unknown" } }, "required": ["kind"] } }
-            }
-          }
-        }
-      ]
+        "geometry": { "$ref": "#/definitions/geometry" }
+      }
     },
     "nullablePositiveNumber": {
       "anyOf": [{ "type": "null" }, { "type": "number", "exclusiveMinimum": 0 }]

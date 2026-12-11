@@ -59,10 +59,6 @@
         "kind": "parametric",
         "recipe": "shelving-grid-v1",
         "parameters": { "columns": 2, "rows": 2, "panelThicknessMm": 38 }
-      },
-      "assessment": {
-        "status": "review",
-        "warnings": ["Panel thickness is inferred; the back and internal construction are not verified."]
       }
     }
   ],

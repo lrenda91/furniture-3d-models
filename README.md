@@ -97,13 +97,19 @@ this format. It records scanned URLs, explicit variants, dimensions in millimetr
 materials, geometry, evidence, and extraction warnings. Mesh and texture asset
 paths are forward-slash paths relative to the metadata file and must refer to
 versioned inputs, not ignored generated outputs. Geometry uses millimetres and a
-Y-up coordinate system; rotations are in degrees. A `ready` variant must have
-known external dimensions and geometry, although that does not prove its accuracy.
-Recipe names and parameters are not yet implemented or standardized.
+Y-up coordinate system; rotations are in degrees. Missing dimensions and unknown
+geometry are valid metadata states; the creation prompt should report limitations
+and create the geometry that can be supported by available evidence. Recipe names
+and parameters are not yet implemented or standardized.
 
 JSON Schema checks the document structure, not whether IDs and evidence pointers
-resolve, assets exist, extraction claims are accurate, or a model can be built.
-Those checks and migration of existing providers remain future work.
+resolve or extraction claims are accurate. Run `npm install`, then
+`npm run validate:metadata -- _shared/model.example.json` to validate metadata
+against the schema and confirm that explicitly referenced source assets exist.
+The validator does not test URL reachability or decide which geometry can be
+created. Missing or unknown details remain valid metadata; the creation prompt
+should report limitations and create the supported geometry. DAE generation and
+migration of existing providers remain separate future work.
 
 Source information for existing catalogs may be incomplete or unavailable.
 Products, names, and marks belong to their respective owners; this repository is
