@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://example.org/furniture-3d-models/model.schema.json",
+  "$id": "urn:furniture-3d-models:model.schema:1.0.0",
   "title": "Canonical furniture model metadata",
   "description": "Versioned inputs for extracting and eventually generating furniture models. Existing providers do not yet consume this format.",
   "type": "object",
