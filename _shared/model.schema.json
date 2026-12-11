@@ -149,16 +149,16 @@
       "anyOf": [{ "type": "null" }, { "type": "number", "exclusiveMinimum": 0 }]
     },
     "geometry": {
-      "description": "Coordinates are millimetres, Y-up, with rotations in degrees. Recipe support is implementation-specific.",
+      "description": "Coordinates are millimetres, Y-up, with rotations in degrees. Recipe support is implementation-specific; customization is owned by the recipe's generator and its contents are not schema-validated.",
       "oneOf": [
         {
           "type": "object",
           "additionalProperties": false,
-          "required": ["kind", "recipe", "parameters"],
+          "required": ["kind", "recipe", "customization"],
           "properties": {
             "kind": { "const": "parametric" },
             "recipe": { "$ref": "#/definitions/nonEmptyString" },
-            "parameters": { "type": "object" }
+            "customization": { "type": "object" }
           }
         },
         {

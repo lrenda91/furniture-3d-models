@@ -100,7 +100,11 @@ versioned inputs, not ignored generated outputs. Geometry uses millimetres and a
 Y-up coordinate system; rotations are in degrees. Missing dimensions and unknown
 geometry are valid metadata states; the creation prompt should report limitations
 and create the geometry that can be supported by available evidence. Recipe names
-and parameters are not yet implemented or standardized.
+are selected by the specific generator. Parametric geometry has a free-form
+`customization` object for generator-specific options; the schema checks only that
+it is an object, not its keys or values. Generators must interpret only the
+customization fields they support. Recipe names and generator implementations are
+not yet standardized or connected to the existing providers.
 
 JSON Schema checks the document structure, not whether IDs and evidence pointers
 resolve or extraction claims are accurate. Run `npm install`, then

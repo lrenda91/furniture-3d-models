@@ -57,8 +57,17 @@
       "materialIds": ["white-panel"],
       "geometry": {
         "kind": "parametric",
-        "recipe": "shelving-grid-v1",
-        "parameters": { "columns": 2, "rows": 2, "panelThicknessMm": 38 }
+        "recipe": "example.shelving-grid.v1",
+        "customization": {
+          "columns": 2,
+          "rows": 2,
+          "panelThicknessMm": 38,
+          "rearPanel": false,
+          "generatorOptions": {
+            "shelfLayout": "evenly-spaced",
+            "edgeTreatment": "unmodeled-example-option"
+          }
+        }
       }
     }
   ],
@@ -70,13 +79,13 @@
       "notes": "Illustrative listing of external dimensions; not a real observation."
     },
     {
-      "path": "/variants/0/geometry/parameters/columns",
+      "path": "/variants/0/geometry/customization/columns",
       "status": "observed",
       "sourceIds": ["detail-image"],
       "notes": "Illustrative count from a front image; not a real observation."
     },
     {
-      "path": "/variants/0/geometry/parameters/panelThicknessMm",
+      "path": "/variants/0/geometry/customization/panelThicknessMm",
       "status": "inferred",
       "sourceIds": ["detail-image"],
       "notes": "Illustrative estimate from image proportions; not a measured value."
