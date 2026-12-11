@@ -12,6 +12,35 @@ $finishes = $config.finishes
 $catalog = $config.catalog
 $edgeFinish = $config.edgeFinish
 
+function New-FinishTexture {
+    param([string]$Path, [hashtable]$Finish)
+
+    $size = 512
+    $bitmap = [System.Drawing.Bitmap]::new($size, $size)
+    $base = $Finish.Base
+    try {
+        for ($y = 0; $y -lt $size; $y++) {
+            for ($x = 0; $x -lt $size; $x++) {
+                $grain = 0.0
+                if ($Finish.Wood) {
+                    $wave = [Math]::Sin(($x * 0.075) + ([Math]::Sin($y * 0.018) * 2.4))
+                    $grain = ($wave * 7.5) + ([Math]::Sin($x * 0.31 + $y * 0.012) * 2.1)
+                } elseif ($Finish.Gloss) {
+                    $grain = 1.0 * [Math]::Sin(($x + $y) * 0.012)
+                }
+                $noise = ((($x * 17 + $y * 31) % 13) - 6) * 0.22
+                $red = [Math]::Max(0, [Math]::Min(255, [int]($base[0] + $grain + $noise)))
+                $green = [Math]::Max(0, [Math]::Min(255, [int]($base[1] + $grain + $noise)))
+                $blue = [Math]::Max(0, [Math]::Min(255, [int]($base[2] + $grain + $noise)))
+                $bitmap.SetPixel($x, $y, [System.Drawing.Color]::FromArgb($red, $green, $blue))
+            }
+        }
+        $bitmap.Save($Path, [System.Drawing.Imaging.ImageFormat]::Png)
+    } finally {
+        $bitmap.Dispose()
+    }
+}
+
 function Format-Number([double]$Value) {
     return $Value.ToString('0.######', [Globalization.CultureInfo]::InvariantCulture)
 }
