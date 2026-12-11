@@ -1,0 +1,205 @@
+{
+  "finishes": {
+    "noce": {
+      "Wood": true,
+      "Name": "walnut-effect brown",
+      "Gloss": false,
+      "Base": [
+        116,
+        77,
+        51
+      ]
+    },
+    "marrone-nero": {
+      "Wood": false,
+      "Name": "brown-black",
+      "Gloss": false,
+      "Base": [
+        54,
+        49,
+        45
+      ]
+    },
+    "grigio-legno": {
+      "TwoTone": true,
+      "Wood": false,
+      "Name": "grey / wood effect",
+      "Gloss": false,
+      "Base": [
+        137,
+        139,
+        135
+      ]
+    },
+    "rovere-chiaro": {
+      "Wood": true,
+      "Name": "effect oak with white stain",
+      "Gloss": false,
+      "Base": [
+        190,
+        160,
+        119
+      ]
+    },
+    "bianco": {
+      "Wood": false,
+      "Name": "white",
+      "Gloss": false,
+      "Base": [
+        235,
+        235,
+        230
+      ]
+    },
+    "bianco-lucido": {
+      "Wood": false,
+      "Name": "gloss white",
+      "Gloss": true,
+      "Base": [
+        244,
+        244,
+        241
+      ]
+    }
+  },
+  "catalog": [
+    {
+      "C": 1,
+      "W": 42,
+      "R": 1,
+      "F": [
+        "bianco",
+        "rovere-chiaro",
+        "marrone-nero"
+      ],
+      "H": 41
+    },
+    {
+      "C": 2,
+      "W": 77,
+      "R": 1,
+      "F": [
+        "bianco",
+        "rovere-chiaro",
+        "marrone-nero"
+      ],
+      "H": 41
+    },
+    {
+      "C": 1,
+      "W": 42,
+      "R": 3,
+      "F": [
+        "bianco",
+        "rovere-chiaro",
+        "marrone-nero"
+      ],
+      "H": 112
+    },
+    {
+      "C": 1,
+      "W": 42,
+      "R": 4,
+      "F": [
+        "bianco",
+        "rovere-chiaro",
+        "noce",
+        "marrone-nero"
+      ],
+      "H": 147
+    },
+    {
+      "C": 2,
+      "W": 77,
+      "R": 2,
+      "F": [
+        "bianco",
+        "rovere-chiaro",
+        "noce",
+        "marrone-nero",
+        "bianco-lucido"
+      ],
+      "H": 77
+    },
+    {
+      "C": 2,
+      "W": 77,
+      "R": 3,
+      "F": [
+        "bianco",
+        "rovere-chiaro",
+        "marrone-nero"
+      ],
+      "H": 112
+    },
+    {
+      "C": 2,
+      "W": 77,
+      "R": 4,
+      "F": [
+        "bianco",
+        "rovere-chiaro",
+        "grigio-legno",
+        "noce",
+        "marrone-nero",
+        "bianco-lucido"
+      ],
+      "H": 147
+    },
+    {
+      "C": 3,
+      "W": 112,
+      "R": 3,
+      "F": [
+        "bianco",
+        "marrone-nero"
+      ],
+      "H": 112
+    },
+    {
+      "C": 3,
+      "W": 112,
+      "R": 4,
+      "F": [
+        "bianco",
+        "rovere-chiaro",
+        "noce",
+        "marrone-nero"
+      ],
+      "H": 147
+    },
+    {
+      "C": 4,
+      "W": 147,
+      "R": 4,
+      "F": [
+        "bianco",
+        "rovere-chiaro",
+        "marrone-nero",
+        "bianco-lucido"
+      ],
+      "H": 147
+    },
+    {
+      "C": 5,
+      "W": 182,
+      "R": 5,
+      "F": [
+        "bianco",
+        "rovere-chiaro",
+        "marrone-nero"
+      ],
+      "H": 182
+    }
+  ],
+  "edgeFinish": {
+    "Wood": true,
+    "Name": "Bordo oak light",
+    "Gloss": false,
+    "Base": [
+      190,
+      160,
+      119
+    ]
+  }
+}

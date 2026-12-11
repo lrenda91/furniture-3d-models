@@ -1,0 +1,11 @@
+{
+  "Series": "BONDHOLMEN",
+  "Id": "bondholmen",
+  "Kind": "chair",
+  "D": 65,
+  "Category": "outdoor",
+  "W": 62,
+  "Material": "wood",
+  "H": 90,
+  "Arms": true
+}

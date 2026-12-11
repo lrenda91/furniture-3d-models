@@ -1,0 +1,11 @@
+{
+  "Series": "GNEDBY",
+  "Id": "gnedby",
+  "Kind": "shelves",
+  "D": 17,
+  "Category": "bookcases_shelves",
+  "W": 20,
+  "Material": "white",
+  "Shelves": 10,
+  "H": 202
+}

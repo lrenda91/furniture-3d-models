@@ -1,0 +1,34 @@
+{
+  "vittsjo": {
+    "width": 0.51,
+    "height": 1.75,
+    "depth": 0.36,
+    "frame": 0.012,
+    "glass": 0.005,
+    "bottomPanelY": 0.012,
+    "bottomPanelInset": 0.04,
+    "topPanelInset": 0.04,
+    "topPanelThickness": 0.024,
+    "shelfY": [
+      0.09,
+      0.513,
+      0.937,
+      1.36
+    ],
+    "shelfRailHeight": 0.008,
+    "shelfWidth": 0.47,
+    "shelfDepth": 0.32,
+    "outputFile": "IKEA_VITTSJO_scaffale-51x36x175_marrone-nero-vetro.dae",
+    "displayName": "IKEA VITTSJO Shelf 51x36x175 cm Brown-black Glass"
+  },
+  "lack": {
+    "width": 0.3,
+    "height": 1.9,
+    "depth": 0.3,
+    "board": 0.018,
+    "shelfThickness": 0.05,
+    "shelfCount": 7,
+    "outputFile": "IKEA_LACK_scaffale-30x30x190_marrone-nero_verticale.dae",
+    "displayName": "IKEA LACK Shelf 30x30x190 cm Brown-black Vertical"
+  }
+}

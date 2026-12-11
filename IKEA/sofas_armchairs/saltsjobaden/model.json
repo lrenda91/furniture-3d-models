@@ -1,0 +1,11 @@
+{
+  "Series": "SALTSJOBADEN",
+  "Id": "saltsjobaden",
+  "Kind": "sofa",
+  "D": 90,
+  "Category": "sofas_armchairs",
+  "W": 190,
+  "Material": "fabric",
+  "H": 85,
+  "Arms": true
+}

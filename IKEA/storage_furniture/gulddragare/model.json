@@ -1,0 +1,12 @@
+{
+  "Series": "GULDDRAGARE",
+  "Id": "gulddragare",
+  "Kind": "cabinet",
+  "D": 42,
+  "Category": "storage_furniture",
+  "W": 80,
+  "Material": "wood",
+  "Shelves": 2,
+  "H": 100,
+  "Doors": 2
+}

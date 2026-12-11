@@ -1,0 +1,12 @@
+{
+  "Series": "PLATSA",
+  "Id": "platsa",
+  "Kind": "wardrobe",
+  "D": 55,
+  "Category": "storage_furniture",
+  "W": 80,
+  "Material": "white",
+  "Shelves": 4,
+  "H": 180,
+  "Doors": 2
+}

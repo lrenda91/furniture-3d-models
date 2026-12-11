@@ -1,0 +1,11 @@
+{
+  "Series": "MICKE",
+  "Id": "micke",
+  "Kind": "desk",
+  "D": 50,
+  "Category": "office",
+  "W": 105,
+  "Material": "white",
+  "Drawers": 1,
+  "H": 75
+}

@@ -1,0 +1,11 @@
+{
+  "Series": "STORKLINTA",
+  "Id": "storklinta",
+  "Kind": "dresser",
+  "D": 50,
+  "Category": "storage_furniture",
+  "W": 140,
+  "Material": "wood",
+  "Drawers": 6,
+  "H": 75
+}

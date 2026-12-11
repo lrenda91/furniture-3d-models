@@ -1,0 +1,11 @@
+{
+  "Series": "SODERHAMN",
+  "Id": "soderhamn",
+  "Kind": "sofa",
+  "D": 99,
+  "Category": "sofas_armchairs",
+  "W": 198,
+  "Material": "fabric",
+  "H": 83,
+  "Arms": true
+}

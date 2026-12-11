@@ -1,0 +1,12 @@
+{
+  "Series": "SMASTAD",
+  "Id": "smastad",
+  "Kind": "wardrobe",
+  "D": 55,
+  "Category": "storage_furniture",
+  "W": 60,
+  "Material": "white",
+  "Shelves": 4,
+  "H": 180,
+  "Doors": 1
+}

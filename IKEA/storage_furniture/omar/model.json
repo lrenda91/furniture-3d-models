@@ -1,0 +1,11 @@
+{
+  "Series": "OMAR",
+  "Id": "omar",
+  "Kind": "shelves",
+  "D": 36,
+  "Category": "storage_furniture",
+  "W": 92,
+  "Material": "metal",
+  "Shelves": 3,
+  "H": 94
+}

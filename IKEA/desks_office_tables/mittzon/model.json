@@ -1,0 +1,536 @@
+{
+  "finishes": {
+    "betulla": {
+      "Pattern": "wood",
+      "Name": "Impiallacciatura di betulla",
+      "Base": [
+        211,
+        185,
+        145
+      ]
+    },
+    "noce": {
+      "Pattern": "wood",
+      "Name": "walnut veneer",
+      "Base": [
+        122,
+        79,
+        51
+      ]
+    },
+    "rovere": {
+      "Pattern": "wood",
+      "Name": "oak veneer",
+      "Base": [
+        190,
+        148,
+        98
+      ]
+    },
+    "bianco": {
+      "Pattern": "plain",
+      "Name": "white",
+      "Base": [
+        239,
+        239,
+        233
+      ]
+    },
+    "beige-tessuto": {
+      "Pattern": "fabric",
+      "Name": "Gunnared beige",
+      "Base": [
+        190,
+        177,
+        154
+      ]
+    },
+    "verde": {
+      "Pattern": "plain",
+      "Name": "Verde",
+      "Base": [
+        99,
+        131,
+        102
+      ]
+    },
+    "nero": {
+      "Pattern": "metal",
+      "Name": "black",
+      "Base": [
+        42,
+        43,
+        43
+      ]
+    },
+    "frassino-nero": {
+      "Pattern": "wood",
+      "Name": "black-stained ash",
+      "Base": [
+        51,
+        49,
+        47
+      ]
+    }
+  },
+  "deskLooks": [
+    {
+      "Key": "bianco-bianco",
+      "Top": "bianco",
+      "Frame": "bianco"
+    },
+    {
+      "Key": "betulla-bianco",
+      "Top": "betulla",
+      "Frame": "bianco"
+    },
+    {
+      "Key": "rovere-bianco",
+      "Top": "rovere",
+      "Frame": "bianco"
+    },
+    {
+      "Key": "rovere-nero",
+      "Top": "rovere",
+      "Frame": "nero"
+    },
+    {
+      "Key": "noce-nero",
+      "Top": "noce",
+      "Frame": "nero"
+    },
+    {
+      "Key": "frassino-nero-nero",
+      "Top": "frassino-nero",
+      "Frame": "nero"
+    }
+  ],
+  "conferenceLooks": [
+    {
+      "Key": "bianco-bianco",
+      "Top": "bianco",
+      "Frame": "bianco"
+    },
+    {
+      "Key": "bianco-nero",
+      "Top": "bianco",
+      "Frame": "nero"
+    },
+    {
+      "Key": "betulla-bianco",
+      "Top": "betulla",
+      "Frame": "bianco"
+    },
+    {
+      "Key": "betulla-nero",
+      "Top": "betulla",
+      "Frame": "nero"
+    },
+    {
+      "Key": "rovere-bianco",
+      "Top": "rovere",
+      "Frame": "bianco"
+    },
+    {
+      "Key": "rovere-nero",
+      "Top": "rovere",
+      "Frame": "nero"
+    },
+    {
+      "Key": "noce-nero",
+      "Top": "noce",
+      "Frame": "nero"
+    },
+    {
+      "Key": "frassino-nero-nero",
+      "Top": "frassino-nero",
+      "Frame": "nero"
+    }
+  ],
+  "desks": [
+    {
+      "Id": "scrivania-manuale-120x60",
+      "Name": "Scrivania manuale",
+      "H": 74,
+      "Kind": "manual",
+      "D": 60,
+      "W": 120
+    },
+    {
+      "Id": "scrivania-manuale-120x80",
+      "Name": "Scrivania manuale",
+      "H": 74,
+      "Kind": "manual",
+      "D": 80,
+      "W": 120
+    },
+    {
+      "Id": "scrivania-manuale-140x80",
+      "Name": "Scrivania manuale",
+      "H": 74,
+      "Kind": "manual",
+      "D": 80,
+      "W": 140
+    },
+    {
+      "Id": "scrivania-manuale-160x80",
+      "Name": "Scrivania manuale",
+      "H": 74,
+      "Kind": "manual",
+      "D": 80,
+      "W": 160
+    },
+    {
+      "Id": "scrivania-elettrica-120x60",
+      "Name": "Scrivania elettrica",
+      "H": 74,
+      "Kind": "electric",
+      "D": 60,
+      "W": 120
+    },
+    {
+      "Id": "scrivania-elettrica-120x80",
+      "Name": "Scrivania elettrica",
+      "H": 74,
+      "Kind": "electric",
+      "D": 80,
+      "W": 120
+    },
+    {
+      "Id": "scrivania-elettrica-140x60",
+      "Name": "Scrivania elettrica",
+      "H": 74,
+      "Kind": "electric",
+      "D": 60,
+      "W": 140
+    },
+    {
+      "Id": "scrivania-elettrica-140x80",
+      "Name": "Scrivania elettrica",
+      "H": 74,
+      "Kind": "electric",
+      "D": 80,
+      "W": 140
+    },
+    {
+      "Id": "scrivania-elettrica-160x80",
+      "Name": "Scrivania elettrica",
+      "H": 74,
+      "Kind": "electric",
+      "D": 80,
+      "W": 160
+    }
+  ],
+  "meetingTables": [
+    {
+      "Id": "riunione-140x68x75",
+      "Name": "Tavolo riunioni",
+      "Shape": "rect",
+      "H": 75,
+      "D": 68,
+      "W": 140
+    },
+    {
+      "Id": "riunione-140x108x75",
+      "Name": "Tavolo riunioni",
+      "Shape": "rect",
+      "H": 75,
+      "D": 108,
+      "W": 140
+    },
+    {
+      "Id": "riunione-140x68x105",
+      "Name": "Tavolo riunioni tall",
+      "Shape": "rect",
+      "H": 105,
+      "D": 68,
+      "W": 140
+    },
+    {
+      "Id": "riunione-140x108x105",
+      "Name": "Tavolo riunioni tall",
+      "Shape": "rect",
+      "H": 105,
+      "D": 108,
+      "W": 140
+    },
+    {
+      "Id": "riunione-tondo-120x75",
+      "Name": "Tavolo riunioni rotondo",
+      "Shape": "round",
+      "H": 75,
+      "D": 120,
+      "W": 120
+    }
+  ],
+  "mobileFrames": [
+    {
+      "Id": "struttura-appendiabiti",
+      "Name": "Struttura con bastone appendiabiti",
+      "Bar": true,
+      "Fabric": false,
+      "Shelves": 1,
+      "Whiteboard": false
+    },
+    {
+      "Id": "struttura-ripiani",
+      "Name": "Struttura con ripiani espositivi",
+      "Bar": false,
+      "Fabric": false,
+      "Shelves": 4,
+      "Whiteboard": false
+    },
+    {
+      "Id": "struttura-schermo",
+      "Name": "Struttura con schermo acustico",
+      "Bar": false,
+      "Fabric": true,
+      "Shelves": 0,
+      "Whiteboard": false
+    },
+    {
+      "Id": "struttura-lavagna",
+      "Name": "Struttura con lavagna",
+      "Bar": false,
+      "Fabric": false,
+      "Shelves": 1,
+      "Whiteboard": true
+    },
+    {
+      "Id": "struttura-contenitore",
+      "Name": "Struttura con contenitore e ripiani",
+      "Bar": false,
+      "Fabric": false,
+      "Shelves": 3,
+      "Whiteboard": false
+    },
+    {
+      "Id": "struttura-mista",
+      "Name": "Struttura con appendiabiti e shelf",
+      "Bar": true,
+      "Fabric": false,
+      "Shelves": 2,
+      "Whiteboard": false
+    }
+  ],
+  "specialModels": [
+    {
+      "Id": "pieghevole-140x70",
+      "D": 70,
+      "Kind": "folding",
+      "W": 140,
+      "CablePort": false,
+      "Name": "Tavolo pieghevole con rotelle",
+      "H": 74,
+      "CableTray": false,
+      "Looks": [
+        {
+          "Key": "bianco",
+          "Top": "bianco",
+          "Frame": "bianco"
+        },
+        {
+          "Key": "verde",
+          "Top": "verde",
+          "Frame": "bianco"
+        }
+      ],
+      "Shape": "rect"
+    },
+    {
+      "Id": "laptop-66x50",
+      "D": 50,
+      "Kind": "laptop",
+      "W": 66,
+      "CablePort": false,
+      "Name": "Tavolo laptop con rotelle",
+      "H": 95,
+      "CableTray": false,
+      "Looks": [
+        {
+          "Key": "bianco",
+          "Top": "bianco",
+          "Frame": "bianco"
+        },
+        {
+          "Key": "verde",
+          "Top": "verde",
+          "Frame": "bianco"
+        }
+      ],
+      "Shape": "rect"
+    },
+    {
+      "Id": "schermo-pavimento-70x157",
+      "W": 70,
+      "Looks": [
+        {
+          "Key": "beige",
+          "Top": "beige-tessuto",
+          "Frame": "bianco"
+        }
+      ],
+      "Name": "Schermo acustico da terra",
+      "Kind": "screen",
+      "Wheels": false,
+      "H": 157,
+      "D": 8
+    },
+    {
+      "Id": "schermo-pavimento-90x157",
+      "W": 90,
+      "Looks": [
+        {
+          "Key": "beige",
+          "Top": "beige-tessuto",
+          "Frame": "bianco"
+        }
+      ],
+      "Name": "Schermo acustico da terra",
+      "Kind": "screen",
+      "Wheels": false,
+      "H": 157,
+      "D": 8
+    },
+    {
+      "Id": "schermo-scrivania-70x72",
+      "W": 70,
+      "Looks": [
+        {
+          "Key": "beige",
+          "Top": "beige-tessuto",
+          "Frame": "bianco"
+        }
+      ],
+      "Name": "Schermo acustico da scrivania",
+      "Kind": "screen",
+      "Wheels": false,
+      "H": 72,
+      "D": 4
+    },
+    {
+      "Id": "schermo-scrivania-90x72",
+      "W": 90,
+      "Looks": [
+        {
+          "Key": "beige",
+          "Top": "beige-tessuto",
+          "Frame": "bianco"
+        }
+      ],
+      "Name": "Schermo acustico da scrivania",
+      "Kind": "screen",
+      "Wheels": false,
+      "H": 72,
+      "D": 4
+    },
+    {
+      "Id": "schermo-scrivania-125x72",
+      "W": 125,
+      "Looks": [
+        {
+          "Key": "beige",
+          "Top": "beige-tessuto",
+          "Frame": "bianco"
+        }
+      ],
+      "Name": "Schermo acustico da scrivania",
+      "Kind": "screen",
+      "Wheels": false,
+      "H": 72,
+      "D": 4
+    },
+    {
+      "Id": "schermo-scrivania-145x72",
+      "W": 145,
+      "Looks": [
+        {
+          "Key": "beige",
+          "Top": "beige-tessuto",
+          "Frame": "bianco"
+        }
+      ],
+      "Name": "Schermo acustico da scrivania",
+      "Kind": "screen",
+      "Wheels": false,
+      "H": 72,
+      "D": 4
+    },
+    {
+      "Id": "schermo-scrivania-165x72",
+      "W": 165,
+      "Looks": [
+        {
+          "Key": "beige",
+          "Top": "beige-tessuto",
+          "Frame": "bianco"
+        }
+      ],
+      "Name": "Schermo acustico da scrivania",
+      "Kind": "screen",
+      "Wheels": false,
+      "H": 72,
+      "D": 4
+    },
+    {
+      "Id": "schermo-terra-95x53",
+      "W": 95,
+      "Looks": [
+        {
+          "Key": "beige",
+          "Top": "beige-tessuto",
+          "Frame": "bianco"
+        }
+      ],
+      "Name": "Deflettore acustico sospeso",
+      "Kind": "screen",
+      "Wheels": false,
+      "H": 53,
+      "D": 8
+    },
+    {
+      "CablePort": false,
+      "Id": "struttura-85x205",
+      "W": 85,
+      "Shape": "rect",
+      "Looks": [
+        {
+          "Key": "bianco",
+          "Top": "bianco",
+          "Frame": "bianco"
+        }
+      ],
+      "Bar": false,
+      "Name": "Struttura MITTZON con rotelle",
+      "Shelves": 2,
+      "Fabric": false,
+      "Kind": "rack",
+      "CableTray": false,
+      "Whiteboard": false,
+      "H": 205,
+      "D": 50
+    },
+    {
+      "CablePort": false,
+      "Id": "isola-ufficio-95x87x155",
+      "W": 95,
+      "Shape": "rect",
+      "Looks": [
+        {
+          "Key": "beige",
+          "Top": "bianco",
+          "Frame": "bianco"
+        }
+      ],
+      "Bar": false,
+      "Name": "office island MITTZON",
+      "Shelves": 1,
+      "Fabric": true,
+      "Kind": "rack",
+      "CableTray": false,
+      "Whiteboard": false,
+      "H": 155,
+      "D": 87
+    }
+  ]
+}

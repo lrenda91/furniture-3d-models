@@ -1,0 +1,330 @@
+{
+  "dimensions": {
+    "runWidth": 3.6,
+    "topDepth": 0.7,
+    "overallHeight": 2.1,
+    "counterThickness": 0.04,
+    "baseHeight": 0.77,
+    "toeHeight": 0.1,
+    "caseDepth": 0.58,
+    "upperBottom": 1.28,
+    "upperDepth": 0.35,
+    "board": 0.018,
+    "frontDepth": 0.018
+  },
+  "baseCenter": -0.075,
+  "baseWidthInset": 0.15,
+  "baseDividerX": [
+    -0.6,
+    0,
+    1.2
+  ],
+  "drawerModules": [
+    {
+      "Center": -1.2,
+      "Width": 1.2,
+      "Count": 2
+    },
+    {
+      "Center": -0.3,
+      "Width": 0.6,
+      "Count": 2
+    }
+  ],
+  "doorModules": [
+    {
+      "Center": 0.6,
+      "Width": 1.2,
+      "Count": 2
+    },
+    {
+      "Center": 1.425,
+      "Width": 0.45,
+      "Count": 1
+    }
+  ],
+  "drawerGap": 0.004,
+  "doorGap": 0.004,
+  "gola": {
+    "heightBelowBaseTop": 0.012,
+    "zOffset": 0.003,
+    "width": 1.65,
+    "height": 0.008,
+    "depth": 0.006,
+    "centerX": 0.825,
+    "trolleyWidth": 0.14,
+    "trolleyZOffset": 0.003
+  },
+  "trolley": {
+    "centerX": 1.725,
+    "centerZ": -0.06,
+    "depth": 0.48,
+    "postOffsetX": 0.066,
+    "postY": 0.39,
+    "postSize": [
+      0.01,
+      0.65,
+      0.01
+    ],
+    "trayCount": 3,
+    "trayYStart": 0.2,
+    "trayYStep": 0.23,
+    "traySize": [
+      0.14,
+      0.014
+    ],
+    "rimYAboveTray": 0.035,
+    "rimHeight": 0.05,
+    "rimDepth": 0.008,
+    "rimZInset": 0.006,
+    "wheelXOffset": 0.05,
+    "wheelY": 0.035,
+    "wheelZOffset": 0.2,
+    "wheelSize": [
+      0.035,
+      0.07,
+      0.035
+    ],
+    "coverWidth": 0.15
+  },
+  "tile": {
+    "xStart": -1.65,
+    "xCount": 23,
+    "xStep": 0.15,
+    "zOffset": 0.011,
+    "xJointWidth": 0.001,
+    "xJointDepth": 0.002,
+    "yStep": 0.15,
+    "yStartOffset": 0.15,
+    "yJointHeight": 0.001
+  },
+  "upper": {
+    "cabinetCenters": [
+      -1.05,
+      1.05
+    ],
+    "cabinetWidth": 1.5,
+    "doorCountPerCabinet": 2,
+    "doorGap": 0.004,
+    "doorWidth": 0.744,
+    "doorOffsetsX": [
+      -0.1875,
+      0.1875
+    ],
+    "doorFaceOffset": 0.012,
+    "doorDepth": 0.018,
+    "doorHeightInset": 0.012,
+    "grainSpacing": 0.035,
+    "grainWidth": 0.0015,
+    "grainHeightInset": 0.03,
+    "grainDepth": 0.001,
+    "nicheWidth": 0.6,
+    "nicheBackZOffset": 0.006,
+    "nicheBackDepth": 0.012,
+    "shelfCount": 2,
+    "shelfThickness": 0.018,
+    "shelfDepthInset": 0.018
+  },
+  "cooktop": {
+    "x": -0.45,
+    "yAboveCounter": 0.006,
+    "z": 0.045,
+    "size": [
+      0.68,
+      0.012,
+      0.5
+    ],
+    "burners": [
+      {
+        "x": -0.63,
+        "z": -0.08
+      },
+      {
+        "x": -0.63,
+        "z": 0.16
+      },
+      {
+        "x": -0.27,
+        "z": -0.08
+      },
+      {
+        "x": -0.27,
+        "z": 0.16
+      }
+    ],
+    "burnerSize": [
+      0.13,
+      0.004,
+      0.13
+    ],
+    "burnerCenterSize": [
+      0.048,
+      0.002,
+      0.048
+    ],
+    "burnerYAboveCounter": 0.014,
+    "burnerCenterYAboveCounter": 0.017
+  },
+  "sink": {
+    "rim": {
+      "x": 0.65,
+      "yAboveCounter": 0.006,
+      "z": 0.04,
+      "size": [
+        1,
+        0.012,
+        0.48
+      ]
+    },
+    "basin": {
+      "x": 0.42,
+      "yAboveCounter": 0.014,
+      "z": 0.04,
+      "size": [
+        0.52,
+        0.006,
+        0.39
+      ]
+    },
+    "drainer": {
+      "x": 0.91,
+      "yAboveCounter": 0.018,
+      "z": 0.04,
+      "angle": 5,
+      "size": [
+        0.41,
+        0.012,
+        0.39
+      ],
+      "ridgeCount": 7,
+      "ridgeStartXOffset": -0.15,
+      "ridgeStepX": 0.05,
+      "ridgeYAboveDrainer": 0.008,
+      "ridgeSize": [
+        0.004,
+        0.006,
+        0.34
+      ]
+    },
+    "faucet": {
+      "base": [
+        0.63,
+        0.035,
+        -0.22,
+        0.08,
+        0.03,
+        0.08
+      ],
+      "stem": [
+        0.63,
+        0.16,
+        -0.22,
+        0.025,
+        0.24,
+        0.025
+      ],
+      "spout": [
+        0.63,
+        0.27,
+        -0.1,
+        0.025,
+        0.025,
+        0.24
+      ]
+    }
+  },
+  "materials": {
+    "body": [
+      145,
+      130,
+      113
+    ],
+    "front": [
+      157,
+      143,
+      128
+    ],
+    "kick": [
+      71,
+      67,
+      61
+    ],
+    "handle": [
+      62,
+      59,
+      54
+    ],
+    "counter": [
+      238,
+      236,
+      227
+    ],
+    "tile": [
+      231,
+      227,
+      217
+    ],
+    "grout": [
+      218,
+      212,
+      201
+    ],
+    "walnut": [
+      74,
+      51,
+      37
+    ],
+    "walnut_grain": [
+      98,
+      69,
+      49
+    ],
+    "niche": [
+      224,
+      220,
+      210
+    ],
+    "appliance": [
+      205,
+      205,
+      202
+    ],
+    "burner": [
+      123,
+      124,
+      122
+    ],
+    "steel": [
+      168,
+      170,
+      166
+    ],
+    "sink": [
+      90,
+      98,
+      97
+    ],
+    "gola": [
+      62,
+      59,
+      54
+    ],
+    "trolley_steel": [
+      153,
+      155,
+      152
+    ],
+    "trolley_tray": [
+      117,
+      121,
+      118
+    ],
+    "trolley_dark": [
+      55,
+      57,
+      56
+    ]
+  },
+  "outputFile": "facciata-cucina-360x210-piano-70.dae",
+  "sceneName": "Kitchen front 360x210 cm, 70 cm worktop"
+}

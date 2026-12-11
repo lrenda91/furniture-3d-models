@@ -1,0 +1,1308 @@
+{
+  "finishes": {
+    "giallo-scuro": {
+      "Pattern": "metal",
+      "Name": "Giallo dark",
+      "Base": [
+        168,
+        117,
+        25
+      ]
+    },
+    "marrone-nero": {
+      "Pattern": "wood",
+      "Name": "brown black",
+      "Base": [
+        57,
+        48,
+        42
+      ]
+    },
+    "grigio-scuro": {
+      "Pattern": "plain",
+      "Name": "grey dark",
+      "Base": [
+        91,
+        93,
+        92
+      ]
+    },
+    "bianco": {
+      "Pattern": "plain",
+      "Name": "white",
+      "Base": [
+        237,
+        237,
+        232
+      ]
+    },
+    "marrone-scuro": {
+      "Pattern": "wood",
+      "Name": "dark brown",
+      "Base": [
+        86,
+        58,
+        43
+      ]
+    },
+    "antracite": {
+      "Pattern": "metal",
+      "Name": "Antracite",
+      "Base": [
+        55,
+        57,
+        58
+      ]
+    },
+    "marrone-chiaro": {
+      "Pattern": "wood",
+      "Name": "light brown",
+      "Base": [
+        170,
+        134,
+        96
+      ]
+    },
+    "nero": {
+      "Pattern": "metal",
+      "Name": "black",
+      "Base": [
+        39,
+        40,
+        40
+      ]
+    },
+    "bianco-sporco": {
+      "Pattern": "plain",
+      "Name": "off-white",
+      "Base": [
+        221,
+        218,
+        206
+      ]
+    },
+    "vetro": {
+      "Pattern": "glass",
+      "Name": "glass clear",
+      "Base": [
+        194,
+        215,
+        222
+      ]
+    },
+    "grigio-beige": {
+      "Pattern": "wood",
+      "Name": "grey-beige",
+      "Base": [
+        190,
+        181,
+        164
+      ]
+    },
+    "nero-rovere": {
+      "Pattern": "wood",
+      "Name": "oak-effect black",
+      "Base": [
+        47,
+        43,
+        38
+      ]
+    },
+    "grigio-verde": {
+      "Pattern": "plain",
+      "Name": "grey verde",
+      "Base": [
+        118,
+        132,
+        113
+      ]
+    },
+    "grigio-marrone": {
+      "Pattern": "wood",
+      "Name": "brown-grey",
+      "Base": [
+        119,
+        103,
+        87
+      ]
+    },
+    "vetro-satinato": {
+      "Pattern": "glass",
+      "Name": "glass smerigliato",
+      "Base": [
+        211,
+        214,
+        208
+      ]
+    },
+    "grigio": {
+      "Pattern": "plain",
+      "Name": "grey",
+      "Base": [
+        151,
+        153,
+        151
+      ]
+    },
+    "rosa": {
+      "Pattern": "plain",
+      "Name": "Rosa light",
+      "Base": [
+        214,
+        157,
+        166
+      ]
+    },
+    "noce": {
+      "Pattern": "wood",
+      "Name": "walnut-effect brown",
+      "Base": [
+        122,
+        82,
+        55
+      ]
+    },
+    "blu": {
+      "Pattern": "metal",
+      "Name": "Blu",
+      "Base": [
+        36,
+        77,
+        118
+      ]
+    },
+    "rovere": {
+      "Pattern": "wood",
+      "Name": "oak",
+      "Base": [
+        182,
+        143,
+        93
+      ]
+    }
+  },
+  "catalog": [
+    {
+      "Variants": [
+        {
+          "Body": "antracite",
+          "Door": "vetro",
+          "Frame": "antracite",
+          "Sku": "50450137"
+        }
+      ],
+      "Id": "rudsta-80x37x120",
+      "D": 37,
+      "Shelves": 2,
+      "W": 80,
+      "Back": "metal",
+      "Name": "RUDSTA display cabinet",
+      "H": 120,
+      "SideGlass": true,
+      "Family": "metal",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "antracite",
+          "Door": "vetro",
+          "Frame": "antracite",
+          "Sku": "60434825"
+        },
+        {
+          "Body": "blu",
+          "Door": "vetro",
+          "Frame": "blu",
+          "Sku": "90601417"
+        }
+      ],
+      "Id": "rudsta-42x37x155",
+      "D": 37,
+      "Shelves": 3,
+      "W": 42,
+      "Back": "metal",
+      "Name": "RUDSTA display cabinet",
+      "H": 155,
+      "SideGlass": true,
+      "Family": "metal",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "nero",
+          "Door": "vetro",
+          "Frame": "nero",
+          "Sku": "00520519"
+        },
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "00501243"
+        },
+        {
+          "Body": "nero",
+          "Light": true,
+          "Door": "vetro",
+          "Frame": "nero",
+          "Sku": "S89522925"
+        },
+        {
+          "Body": "bianco",
+          "Light": true,
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S39522956"
+        }
+      ],
+      "Id": "blaliden-35x32x151",
+      "D": 32,
+      "Shelves": 4,
+      "W": 35,
+      "Back": "glass",
+      "Name": "BLALIDEN display cabinet",
+      "H": 151,
+      "SideGlass": true,
+      "Family": "metal",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "antracite",
+          "Door": "vetro",
+          "Frame": "antracite",
+          "Sku": "30396448"
+        },
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "00396416"
+        }
+      ],
+      "Lock": true,
+      "Id": "milsbo-73x42x175",
+      "D": 42,
+      "Shelves": 4,
+      "W": 73,
+      "Back": "glass",
+      "Name": "MILSBO display cabinet",
+      "H": 175,
+      "SideGlass": true,
+      "Family": "metal",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "grigio-scuro",
+          "Door": "vetro",
+          "Frame": "grigio-scuro",
+          "Sku": "00242278"
+        },
+        {
+          "Body": "giallo-scuro",
+          "Door": "vetro",
+          "Frame": "giallo-scuro",
+          "Sku": "50601424"
+        }
+      ],
+      "Id": "fabrikor-57x47x150",
+      "D": 47,
+      "Shelves": 3,
+      "W": 57,
+      "Back": "glass",
+      "Name": "FABRIKOR display cabinet",
+      "H": 150,
+      "SideGlass": true,
+      "Family": "metal",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "80502998"
+        }
+      ],
+      "Id": "baggebo-34x30x116",
+      "D": 30,
+      "Shelves": 2,
+      "W": 34,
+      "Back": "metal",
+      "Name": "BAGGEBO display cabinet",
+      "H": 116,
+      "SideGlass": true,
+      "Family": "metal",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "50300666"
+        }
+      ],
+      "Id": "brimnes-78x41x95",
+      "D": 41,
+      "DoorCount": 2,
+      "Shelves": 2,
+      "W": 78,
+      "Name": "BRIMNES display cabinet low",
+      "H": 95,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "90409872"
+        }
+      ],
+      "Id": "brimnes-80x41x190",
+      "D": 41,
+      "DoorCount": 2,
+      "Shelves": 4,
+      "W": 80,
+      "Name": "BRIMNES display cabinet tall",
+      "H": 190,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "30415055"
+        },
+        {
+          "Body": "grigio",
+          "Door": "vetro",
+          "Frame": "grigio",
+          "Sku": "80415048"
+        }
+      ],
+      "Id": "hauga-105x47x116",
+      "D": 47,
+      "DoorCount": 2,
+      "Shelves": 2,
+      "W": 105,
+      "Name": "HAUGA display cabinet sliding",
+      "H": 116,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "00529256"
+        },
+        {
+          "Body": "grigio-beige",
+          "Door": "vetro",
+          "Frame": "grigio-beige",
+          "Sku": "90529252"
+        }
+      ],
+      "Id": "havsta-81x35x123",
+      "D": 35,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 81,
+      "Name": "HAVSTA display cabinet",
+      "H": 123,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "00529256"
+        },
+        {
+          "Body": "grigio-beige",
+          "Door": "vetro",
+          "Frame": "grigio-beige",
+          "Sku": "90529252"
+        }
+      ],
+      "Id": "havsta-121x35x123",
+      "D": 35,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 121,
+      "Name": "HAVSTA display cabinet",
+      "H": 123,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S09534654"
+        },
+        {
+          "Body": "grigio-beige",
+          "Door": "vetro",
+          "Frame": "grigio-beige",
+          "Sku": "S49534652"
+        }
+      ],
+      "Id": "havsta-81x37x134",
+      "D": 37,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 81,
+      "Plinth": 0.12,
+      "Name": "HAVSTA display cabinet with plinth",
+      "H": 134,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "grigio-beige",
+          "Door": "vetro",
+          "Frame": "grigio-beige",
+          "Sku": "S89534669"
+        },
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S29534672"
+        }
+      ],
+      "Id": "havsta-121x37x134",
+      "D": 37,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 121,
+      "Plinth": 0.12,
+      "Name": "HAVSTA display cabinet with plinth",
+      "H": 134,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S79534735"
+        },
+        {
+          "Body": "grigio-beige",
+          "Door": "vetro",
+          "Frame": "grigio-beige",
+          "Sku": "S09534734"
+        }
+      ],
+      "Id": "havsta-81x47x212",
+      "D": 47,
+      "DoorCount": 2,
+      "Shelves": 5,
+      "W": 81,
+      "Name": "HAVSTA tall cabinet con glass doors",
+      "H": 212,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S49597461"
+        },
+        {
+          "Body": "grigio-beige",
+          "Door": "vetro",
+          "Frame": "grigio-beige",
+          "Sku": "S69597460"
+        }
+      ],
+      "Id": "havsta-121x47x212",
+      "D": 47,
+      "DoorCount": 4,
+      "Shelves": 5,
+      "W": 121,
+      "Name": "HAVSTA tall cabinet con glass doors",
+      "H": 212,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco-sporco",
+          "Door": "vetro",
+          "Frame": "marrone-chiaro",
+          "Sku": "50413507"
+        },
+        {
+          "Body": "grigio-verde",
+          "Door": "vetro",
+          "Frame": "marrone-chiaro",
+          "Sku": "00596161"
+        },
+        {
+          "Body": "marrone-nero",
+          "Door": "vetro",
+          "Frame": "marrone-chiaro",
+          "Sku": "50452297"
+        }
+      ],
+      "Drawers": 3,
+      "Id": "hemnes-90x37x197",
+      "D": 37,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 90,
+      "Name": "HEMNES display cabinet con cassetti",
+      "H": 197,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "rovere",
+          "Door": "vetro",
+          "Frame": "rovere",
+          "Sku": "00489284"
+        }
+      ],
+      "Id": "tonstad-82x37x120",
+      "D": 37,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 82,
+      "Name": "TONSTAD display cabinet sliding",
+      "H": 120,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco-sporco",
+          "Door": "vetro",
+          "Frame": "bianco-sporco",
+          "Sku": "40488895"
+        }
+      ],
+      "Id": "tonstad-81x37x116",
+      "D": 37,
+      "DoorCount": 2,
+      "Shelves": 2,
+      "W": 81,
+      "Name": "TONSTAD display cabinet sliding",
+      "H": 116,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco-sporco",
+          "Door": "vetro",
+          "Frame": "bianco-sporco",
+          "Sku": "20488896"
+        }
+      ],
+      "Id": "tonstad-120x37x116",
+      "D": 37,
+      "DoorCount": 2,
+      "Shelves": 2,
+      "W": 120,
+      "Name": "TONSTAD display cabinet sliding",
+      "H": 116,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "rovere",
+          "Door": "vetro",
+          "Frame": "rovere",
+          "Sku": "S39515055"
+        }
+      ],
+      "Id": "tonstad-82x47x201",
+      "D": 47,
+      "DoorCount": 2,
+      "Shelves": 5,
+      "W": 82,
+      "Name": "TONSTAD display cabinet tall",
+      "H": 201,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "rovere",
+          "Door": "vetro",
+          "Frame": "rovere",
+          "Sku": "S69515068"
+        },
+        {
+          "Body": "bianco-sporco",
+          "Door": "vetro",
+          "Frame": "bianco-sporco",
+          "Sku": "S89571770"
+        }
+      ],
+      "Id": "tonstad-120x37x120",
+      "D": 37,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 120,
+      "Name": "TONSTAD display cabinet",
+      "H": 120,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "rovere",
+          "Door": "vetro",
+          "Frame": "rovere",
+          "Sku": "S69515068"
+        }
+      ],
+      "Id": "tonstad-202x37x120",
+      "D": 37,
+      "DoorCount": 4,
+      "Shelves": 3,
+      "W": 202,
+      "Name": "TONSTAD cabinet display cabinet largo",
+      "H": 120,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "10496038"
+        }
+      ],
+      "Id": "idanas-121x50x135",
+      "D": 50,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 121,
+      "Name": "IDANAS display cabinet",
+      "H": 135,
+      "Family": "wood",
+      "Door": "folding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "grigio-scuro",
+          "Door": "vetro",
+          "Frame": "grigio-scuro",
+          "Sku": "00242278"
+        },
+        {
+          "Body": "giallo-scuro",
+          "Door": "vetro",
+          "Frame": "giallo-scuro",
+          "Sku": "50601424"
+        }
+      ],
+      "Id": "fabrikor-57x47x150",
+      "D": 47,
+      "DoorCount": 1,
+      "Shelves": 3,
+      "W": 57,
+      "Back": "glass",
+      "Name": "FABRIKOR display cabinet",
+      "H": 150,
+      "SideGlass": true,
+      "Family": "metal",
+      "Door": "glass"
+    },
+    {
+      "Id": "milsbo-73x42x175",
+      "W": 73,
+      "Door": "glass",
+      "Name": "MILSBO display cabinet",
+      "Shelves": 4,
+      "Family": "metal",
+      "Lock": true,
+      "Variants": [
+        {
+          "Body": "antracite",
+          "Door": "vetro",
+          "Frame": "antracite",
+          "Sku": "30396448"
+        },
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "00396416"
+        }
+      ],
+      "SideGlass": true,
+      "DoorCount": 2,
+      "Back": "glass",
+      "H": 175,
+      "D": 42
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "80502998"
+        }
+      ],
+      "Id": "baggebo-34x30x116",
+      "D": 30,
+      "DoorCount": 1,
+      "Shelves": 2,
+      "W": 34,
+      "Back": "metal",
+      "Name": "BAGGEBO display cabinet",
+      "H": 116,
+      "SideGlass": true,
+      "Family": "metal",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "rosa",
+          "Door": "vetro",
+          "Frame": "rosa",
+          "Sku": "80616952"
+        }
+      ],
+      "Id": "ikeaps-73x36x160",
+      "D": 36,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 73,
+      "Back": "metal",
+      "Name": "IKEA PS 2026 display cabinet",
+      "H": 160,
+      "SideGlass": true,
+      "Family": "metal",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "grigio-marrone",
+          "Door": "vetro",
+          "Frame": "grigio-marrone",
+          "Sku": "80466556"
+        }
+      ],
+      "Id": "lanesund-121x37x152",
+      "D": 37,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 121,
+      "Name": "LANESUND display cabinet",
+      "H": 152,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "rovere",
+          "Door": "vetro",
+          "Frame": "rovere",
+          "Sku": "60586692"
+        }
+      ],
+      "Id": "stockholm-100x40x86",
+      "D": 40,
+      "DoorCount": 2,
+      "Shelves": 2,
+      "W": 100,
+      "Name": "STOCKHOLM 2025 display cabinet",
+      "H": 86,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco-sporco",
+          "Door": "vetro",
+          "Frame": "bianco-sporco",
+          "Sku": "40597644"
+        }
+      ],
+      "Id": "fjarjkarl-87x45x161",
+      "D": 45,
+      "DoorCount": 2,
+      "Shelves": 4,
+      "W": 87,
+      "Name": "FARKARL display cabinet",
+      "H": 161,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "80542876"
+        }
+      ],
+      "Id": "vihals-95x37x90",
+      "D": 37,
+      "DoorCount": 2,
+      "Shelves": 2,
+      "W": 95,
+      "Name": "VIHALS display cabinet low",
+      "H": 90,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "90409872"
+        }
+      ],
+      "Id": "brimnes-80x41x190",
+      "D": 41,
+      "DoorCount": 2,
+      "Shelves": 4,
+      "W": 80,
+      "Name": "BRIMNES display cabinet",
+      "H": 190,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S29336356"
+        },
+        {
+          "Body": "grigio-scuro",
+          "Door": "vetro",
+          "Frame": "grigio-scuro",
+          "Sku": "S49336341"
+        },
+        {
+          "Body": "blu",
+          "Door": "vetro",
+          "Frame": "blu",
+          "Sku": "S89602125"
+        },
+        {
+          "Body": "noce",
+          "Door": "vetro",
+          "Frame": "noce",
+          "Sku": "S29533012"
+        }
+      ],
+      "Id": "eket-35x25x35",
+      "D": 25,
+      "DoorCount": 1,
+      "Shelves": 0,
+      "W": 35,
+      "Name": "EKET cabinet con anta in glass",
+      "H": 35,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "grigio-scuro",
+          "Door": "vetro",
+          "Frame": "grigio-scuro",
+          "Sku": "90496384"
+        }
+      ],
+      "Id": "idasen-120x50x140",
+      "D": 50,
+      "DoorCount": 2,
+      "Shelves": 3,
+      "W": 120,
+      "Back": "metal",
+      "Name": "IDASEN display cabinet sliding",
+      "H": 140,
+      "SideGlass": true,
+      "Family": "metal",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S59622846"
+        },
+        {
+          "Body": "grigio-scuro",
+          "Door": "vetro",
+          "Frame": "grigio-scuro",
+          "Sku": "S29622838"
+        }
+      ],
+      "Id": "besta-60x42x193",
+      "D": 42,
+      "DoorCount": 1,
+      "Shelves": 5,
+      "W": 60,
+      "Name": "BESTA display cabinet tall",
+      "H": 193,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S29059448"
+        },
+        {
+          "Body": "grigio-scuro",
+          "Door": "vetro",
+          "Frame": "grigio-scuro",
+          "Sku": "S89508137"
+        },
+        {
+          "Body": "marrone-nero",
+          "Door": "vetro",
+          "Frame": "marrone-nero",
+          "Sku": "S79059262"
+        }
+      ],
+      "Id": "besta-120x42x193",
+      "D": 42,
+      "DoorCount": 2,
+      "Shelves": 5,
+      "W": 120,
+      "Name": "BESTA display cabinet tall",
+      "H": 193,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S09208029"
+        },
+        {
+          "Body": "marrone-nero",
+          "Door": "vetro",
+          "Frame": "marrone-nero",
+          "Sku": "S69208026"
+        }
+      ],
+      "Id": "besta-180x42x112",
+      "D": 42,
+      "DoorCount": 3,
+      "Shelves": 3,
+      "W": 180,
+      "Name": "BESTA credenza display cabinet",
+      "H": 112,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S79437273"
+        }
+      ],
+      "Id": "idanas-244x39x211",
+      "D": 39,
+      "DoorCount": 4,
+      "Shelves": 5,
+      "W": 244,
+      "Name": "IDANAS combination con glass doors",
+      "H": 211,
+      "Family": "wood",
+      "Door": "folding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S19521095"
+        }
+      ],
+      "Id": "vihals-190x37x200",
+      "D": 37,
+      "DoorCount": 4,
+      "Shelves": 4,
+      "W": 190,
+      "Name": "VIHALS combination con glass doors",
+      "H": 200,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S59521215"
+        }
+      ],
+      "Id": "vihals-285x37x90",
+      "D": 37,
+      "DoorCount": 4,
+      "Shelves": 2,
+      "W": 285,
+      "Name": "VIHALS combination display cabinet low",
+      "H": 90,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S89388644"
+        },
+        {
+          "Body": "grigio",
+          "Door": "vetro",
+          "Frame": "grigio",
+          "Sku": "S09388643"
+        }
+      ],
+      "Id": "hauga-244x46x116",
+      "D": 46,
+      "DoorCount": 2,
+      "Shelves": 2,
+      "W": 244,
+      "Name": "HAUGA combination display cabinet",
+      "H": 116,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S39534836"
+        }
+      ],
+      "Id": "havsta-202x47x212",
+      "D": 47,
+      "DoorCount": 4,
+      "Shelves": 5,
+      "W": 202,
+      "Name": "HAVSTA combination con glass doors",
+      "H": 212,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S19534880"
+        },
+        {
+          "Body": "grigio-beige",
+          "Door": "vetro",
+          "Frame": "grigio-beige",
+          "Sku": "S39534879"
+        }
+      ],
+      "Id": "havsta-242x47x212",
+      "D": 47,
+      "DoorCount": 4,
+      "Shelves": 5,
+      "W": 242,
+      "Name": "HAVSTA combination con glass doors",
+      "H": 212,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco",
+          "Door": "vetro",
+          "Frame": "bianco",
+          "Sku": "S39534902"
+        },
+        {
+          "Body": "grigio-beige",
+          "Door": "vetro",
+          "Frame": "grigio-beige",
+          "Sku": "S59534901"
+        }
+      ],
+      "Id": "havsta-243x47x212",
+      "D": 47,
+      "DoorCount": 4,
+      "Shelves": 5,
+      "W": 243,
+      "Name": "HAVSTA cabinet con glass doors",
+      "H": 212,
+      "Family": "wood",
+      "Door": "glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco-sporco",
+          "Door": "vetro",
+          "Frame": "bianco-sporco",
+          "Sku": "S39571758"
+        }
+      ],
+      "Id": "tonstad-243x37x116",
+      "D": 37,
+      "DoorCount": 4,
+      "Shelves": 2,
+      "W": 243,
+      "Name": "TONSTAD combination with sliding doors",
+      "H": 116,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "bianco-sporco",
+          "Door": "vetro",
+          "Frame": "bianco-sporco",
+          "Sku": "S99571760"
+        }
+      ],
+      "Id": "tonstad-282x37x116",
+      "D": 37,
+      "DoorCount": 4,
+      "Shelves": 2,
+      "W": 282,
+      "Name": "TONSTAD combination with sliding doors",
+      "H": 116,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "rovere",
+          "Door": "vetro",
+          "Frame": "rovere",
+          "Sku": "S79515058"
+        }
+      ],
+      "Id": "tonstad-284x37x120",
+      "D": 37,
+      "DoorCount": 4,
+      "Shelves": 3,
+      "W": 284,
+      "Name": "TONSTAD cabinet display cabinet largo",
+      "H": 120,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "rovere",
+          "Door": "vetro",
+          "Frame": "rovere",
+          "Sku": "S39515060"
+        }
+      ],
+      "Id": "tonstad-245x47x201",
+      "D": 47,
+      "DoorCount": 4,
+      "Shelves": 5,
+      "W": 245,
+      "Name": "TONSTAD combination display cabinet tall",
+      "H": 201,
+      "Family": "wood",
+      "Door": "sliding-glass"
+    },
+    {
+      "Variants": [
+        {
+          "Body": "grigio-marrone",
+          "Door": "vetro",
+          "Frame": "grigio-marrone",
+          "Sku": "S89514727"
+        }
+      ],
+      "Id": "lanesund-242x37x152",
+      "D": 37,
+      "DoorCount": 4,
+      "Shelves": 3,
+      "W": 242,
+      "Name": "LANESUND combination con glass doors",
+      "H": 152,
+      "Family": "wood",
+      "Door": "glass"
+    }
+  ]
+}

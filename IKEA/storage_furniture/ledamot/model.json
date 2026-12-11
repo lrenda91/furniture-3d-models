@@ -1,0 +1,12 @@
+{
+  "Series": "LEDAMOT",
+  "Id": "ledamot",
+  "Kind": "cabinet",
+  "D": 42,
+  "Category": "storage_furniture",
+  "W": 150,
+  "Material": "wood",
+  "Shelves": 1,
+  "H": 75,
+  "Doors": 2
+}

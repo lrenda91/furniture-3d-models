@@ -1,0 +1,12 @@
+{
+  "Series": "LASTARE",
+  "Id": "lastare",
+  "Kind": "wardrobe",
+  "D": 62,
+  "Category": "storage_furniture",
+  "W": 120,
+  "Material": "white",
+  "Shelves": 4,
+  "H": 201,
+  "Doors": 2
+}

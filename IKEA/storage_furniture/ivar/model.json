@@ -1,0 +1,11 @@
+{
+  "Series": "IVAR",
+  "Id": "ivar",
+  "Kind": "shelves",
+  "D": 30,
+  "Category": "storage_furniture",
+  "W": 89,
+  "Material": "wood",
+  "Shelves": 5,
+  "H": 179
+}

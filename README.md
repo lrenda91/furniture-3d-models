@@ -1,0 +1,94 @@
+# IKEA 3D Furniture Models
+
+Parametric COLLADA models for Sweet Home 3D. These are simplified reconstructions,
+not official IKEA CAD files or construction drawings. Unless stated otherwise,
+textures and materials are procedural and indicative; small hardware and internal
+details may be omitted.
+
+## Catalogs
+
+### BILLY
+
+The BILLY generator creates 125 models in `IKEA/bookcases_shelves/billy`,
+including open bookcases, top units, selected OXBERG and HOGBO combinations, and
+extra shelves in the finishes defined by the generator. External dimensions have
+been checked; extra-shelf thickness and door and hardware details are approximate.
+The catalog does not include every accessory or configuration. Keep the `textures`
+folder beside the DAE files when importing them.
+
+### KALLAX
+
+The KALLAX catalog contains 40 COLLADA files for basic shelving in 11 sizes and
+the finishes identified in IKEA product listings. The grey/wood-effect version
+uses grey surfaces and light-oak front edges. Dimensions are nominal; the open
+units omit backs, accessories, hardware, and construction tolerances. Inserts,
+drawers, doors, desks, and TV combinations are separate products and are not
+included in this catalog.
+
+### BESTA
+
+The BESTA generator creates 112 models in `IKEA/storage_furniture/besta`,
+including sideboards, open frames, cabinets with doors or drawers, bookcases, and
+display cabinets. Complete wall and TV combinations are not included as individual
+models. Handles, hardware, tolerances, and some construction details are simplified.
+
+### MITTZON
+
+The MITTZON catalog contains 114 models: manual and electric desks in multiple
+sizes and finishes, rectangular and round conference tables, a folding table, a
+laptop table, carts, and desk/floor acoustic screens. Sit/stand desks are shown at
+a nominal height of 74 cm; the DAE files do not animate the frames. Wiring, motors,
+casters, and accessories are simplified.
+
+### Display cabinets
+
+The display-cabinet generator creates 71 models in `IKEA/display_cabinets/display_cabinets`,
+organized by product series and model, with the available sizes and color variants
+grouped together. The selection includes RUDSTA, BLALIDEN, MILSBO, FABRIKOR,
+BAGGEBO, BESTA, HAUGA, HAVSTA, TONSTAD, VIHALS, IDANAS, and other glass-door
+cabinets. It is a selection of standalone furniture, not an automatic import of
+every item and configuration in the IKEA category. Glass, sliding doors, and
+construction details are simplified.
+
+### Other detailed models
+
+- ALEX: one 36 x 58 x 70 cm brown-black drawer unit with five drawers and integrated pulls.
+- BILLY shelving: two additional models, VITTSJO and LACK.
+- BLALIDEN: one 35 x 32 x 151 cm black display cabinet with a clear door and four glass shelves.
+- BESTA: 112 detailed configurations.
+- Kitchen front: one indicative 3.60 x 2.10 m composition with a 70 cm-deep worktop.
+- ZELMA by Deghi: 44 models across 11 furniture types and four finishes.
+
+### Representative family models
+
+The family generator adds 108 simplified parametric models, one per selected series,
+across bathrooms, kitchens, sofas and armchairs, outdoor furniture, beds, bookcases
+and shelving, storage furniture, desks and office tables, dining tables and chairs,
+and office furniture. Dimensions are indicative and do not cover every SKU, finish,
+or configuration. These models complement, but do not replace, the detailed series
+catalogs.
+
+## Importing
+
+In Sweet Home 3D, choose **Furniture > Import furniture**, select a `.dae` file,
+and keep the reported dimensions. Keep each `textures` folder beside its model
+files. For catalogs with per-model subfolders, preserve the original folder layout
+so that material references continue to resolve.
+
+## Regenerating models
+
+Run `IKEA/generate-ikea-models.ps1` from PowerShell to regenerate all current
+models. The master recursively discovers `generate.ps1` files, sorts them by path,
+and stops on the first error; it does not create provider folders. Every product or
+provider folder owns a `generate.ps1` and `model.json`; variant catalogs use JSON
+arrays for products, finishes, and combinations. Family-model JSON is rendered by
+the shared engine in `IKEA/_shared`.
+
+To add a provider, add its versioned folder and `generate.ps1`; the master will
+discover it automatically. Run an individual folder's `generate.ps1` to refresh
+only that provider.
+
+Product dimensions and finishes are based on the linked product listings and
+category pages recorded in each catalog's source notes. Products, names, and marks
+belong to their respective owners; this repository is an independent modeling
+project.

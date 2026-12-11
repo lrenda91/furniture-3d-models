@@ -1,0 +1,12 @@
+{
+  "Series": "SAGMASTER",
+  "Id": "sagmastare",
+  "Kind": "cabinet",
+  "D": 36,
+  "Category": "storage_furniture",
+  "W": 83,
+  "Material": "wood",
+  "Shelves": 2,
+  "H": 128,
+  "Doors": 2
+}

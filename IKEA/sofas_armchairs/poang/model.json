@@ -1,0 +1,11 @@
+{
+  "Series": "POANG",
+  "Id": "poang",
+  "Kind": "armchair",
+  "D": 82,
+  "Category": "sofas_armchairs",
+  "W": 68,
+  "Material": "wood",
+  "H": 100,
+  "Arms": true
+}

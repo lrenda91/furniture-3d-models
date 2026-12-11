@@ -1,0 +1,11 @@
+{
+  "Series": "LILLESATER",
+  "Id": "lillesater",
+  "Kind": "sofa",
+  "D": 90,
+  "Category": "sofas_armchairs",
+  "W": 180,
+  "Material": "fabric",
+  "H": 82,
+  "Arms": true
+}

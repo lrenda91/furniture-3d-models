@@ -1,0 +1,11 @@
+{
+  "Series": "TORPARO",
+  "Id": "torparo",
+  "Kind": "chair",
+  "D": 55,
+  "Category": "outdoor",
+  "W": 50,
+  "Material": "metal",
+  "H": 80,
+  "Arms": false
+}

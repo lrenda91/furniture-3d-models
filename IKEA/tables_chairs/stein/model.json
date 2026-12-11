@@ -1,0 +1,11 @@
+{
+  "Series": "STEIN",
+  "Id": "stein",
+  "Kind": "chair",
+  "D": 55,
+  "Category": "tables_chairs",
+  "W": 48,
+  "Material": "wood",
+  "H": 82,
+  "Arms": false
+}

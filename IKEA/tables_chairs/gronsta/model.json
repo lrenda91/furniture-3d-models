@@ -1,0 +1,11 @@
+{
+  "Series": "GRONSTA",
+  "Id": "gronsta",
+  "Kind": "chair",
+  "D": 56,
+  "Category": "tables_chairs",
+  "W": 58,
+  "Material": "metal",
+  "H": 80,
+  "Arms": true
+}

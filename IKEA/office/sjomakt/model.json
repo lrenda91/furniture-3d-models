@@ -1,0 +1,11 @@
+{
+  "Series": "SJOMAKT",
+  "Id": "sjomakt",
+  "Kind": "desk",
+  "D": 60,
+  "Category": "office",
+  "W": 120,
+  "Material": "wood",
+  "Drawers": 0,
+  "H": 75
+}

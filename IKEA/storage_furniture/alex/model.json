@@ -1,0 +1,28 @@
+{
+  "id": "alex-36x58x70",
+  "name": "IKEA ALEX Drawer Unit 36x58x70 cm Brown-black",
+  "width": 0.36,
+  "height": 0.7,
+  "depth": 0.58,
+  "board": 0.018,
+  "backThickness": 0.003,
+  "frontThickness": 0.018,
+  "drawerHeights": [
+    0.155,
+    0.155,
+    0.105,
+    0.105,
+    0.105
+  ],
+  "drawerGap": 0.002,
+  "drawerWidthInset": 0.006,
+  "grooveInset": 0.014,
+  "footOffset": 0.045,
+  "footSize": [
+    0.018,
+    0.01,
+    0.018
+  ],
+  "footHeight": 0.005,
+  "outputFile": "IKEA_ALEX_cassettiera-36x58x70_marrone-nero.dae"
+}

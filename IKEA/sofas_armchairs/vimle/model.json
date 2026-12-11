@@ -1,0 +1,11 @@
+{
+  "Series": "VIMLE",
+  "Id": "vimle",
+  "Kind": "sofa",
+  "D": 98,
+  "Category": "sofas_armchairs",
+  "W": 190,
+  "Material": "fabric",
+  "H": 83,
+  "Arms": true
+}

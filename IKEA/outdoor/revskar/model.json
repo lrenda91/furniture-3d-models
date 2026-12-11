@@ -1,0 +1,11 @@
+{
+  "Series": "REVSKAR",
+  "Id": "revskar",
+  "Kind": "sofa",
+  "D": 85,
+  "Category": "outdoor",
+  "W": 190,
+  "Material": "metal",
+  "H": 80,
+  "Arms": true
+}

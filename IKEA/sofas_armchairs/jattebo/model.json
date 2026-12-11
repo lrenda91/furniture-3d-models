@@ -1,0 +1,11 @@
+{
+  "Series": "JATTEBO",
+  "Id": "jattebo",
+  "Kind": "sofa",
+  "D": 95,
+  "Category": "sofas_armchairs",
+  "W": 200,
+  "Material": "fabric",
+  "H": 83,
+  "Arms": true
+}

@@ -1,0 +1,12 @@
+{
+  "Series": "RADMANSO TV",
+  "Id": "radmanso-tv",
+  "Kind": "cabinet",
+  "D": 48,
+  "Category": "storage_furniture",
+  "W": 176,
+  "Material": "wood",
+  "Shelves": 1,
+  "H": 66,
+  "Doors": 2
+}

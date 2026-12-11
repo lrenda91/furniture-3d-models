@@ -1,0 +1,12 @@
+{
+  "Series": "PAX",
+  "Id": "pax",
+  "Kind": "wardrobe",
+  "D": 60,
+  "Category": "storage_furniture",
+  "W": 150,
+  "Material": "white",
+  "Shelves": 4,
+  "H": 236,
+  "Doors": 2
+}

@@ -1,0 +1,11 @@
+{
+  "Series": "GULLABERG",
+  "Id": "gullaberg",
+  "Kind": "dresser",
+  "D": 48,
+  "Category": "storage_furniture",
+  "W": 90,
+  "Material": "wood",
+  "Drawers": 6,
+  "H": 122
+}

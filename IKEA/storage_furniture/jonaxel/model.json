@@ -1,0 +1,11 @@
+{
+  "Series": "JONAXEL",
+  "Id": "jonaxel",
+  "Kind": "shelves",
+  "D": 51,
+  "Category": "storage_furniture",
+  "W": 50,
+  "Material": "metal",
+  "Shelves": 5,
+  "H": 173
+}

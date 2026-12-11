@@ -1,0 +1,11 @@
+{
+  "Series": "GERSBY",
+  "Id": "gersby",
+  "Kind": "shelves",
+  "D": 24,
+  "Category": "bookcases_shelves",
+  "W": 60,
+  "Material": "white",
+  "Shelves": 5,
+  "H": 180
+}

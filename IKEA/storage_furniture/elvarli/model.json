@@ -1,0 +1,12 @@
+{
+  "Series": "ELVARLI",
+  "Id": "elvarli",
+  "Kind": "wardrobe",
+  "D": 51,
+  "Category": "storage_furniture",
+  "W": 80,
+  "Material": "white",
+  "Shelves": 4,
+  "H": 222,
+  "Doors": 0
+}

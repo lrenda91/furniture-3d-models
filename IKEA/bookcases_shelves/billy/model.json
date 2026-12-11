@@ -1,0 +1,504 @@
+{
+  "finishes": {
+    "noce": {
+      "Wood": true,
+      "Name": "walnut-effect brown",
+      "Base": [
+        121,
+        82,
+        57
+      ]
+    },
+    "rovere-nero": {
+      "Wood": true,
+      "Name": "oak-effect black",
+      "Base": [
+        45,
+        43,
+        41
+      ]
+    },
+    "bianco": {
+      "Wood": false,
+      "Name": "white",
+      "Base": [
+        238,
+        238,
+        233
+      ]
+    },
+    "rovere-scuro": {
+      "Wood": true,
+      "Name": "dark brown oak effect",
+      "Base": [
+        83,
+        60,
+        46
+      ]
+    },
+    "rovere": {
+      "Wood": true,
+      "Name": "oak effect",
+      "Base": [
+        187,
+        151,
+        108
+      ]
+    },
+    "blu": {
+      "Wood": false,
+      "Name": "Blu",
+      "Base": [
+        49,
+        77,
+        105
+      ]
+    }
+  },
+  "catalog": [
+    {
+      "Id": "40x28x202",
+      "Finishes": [
+        "bianco",
+        "blu",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 28,
+      "W": 40,
+      "Shelves": 5
+    },
+    {
+      "Id": "80x28x202",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 28,
+      "W": 80,
+      "Shelves": 5
+    },
+    {
+      "Id": "40x28x106",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 106,
+      "D": 28,
+      "W": 40,
+      "Shelves": 2
+    },
+    {
+      "Id": "80x28x106",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 106,
+      "D": 28,
+      "W": 80,
+      "Shelves": 2
+    },
+    {
+      "Id": "40x39x202",
+      "Finishes": [
+        "bianco",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 39,
+      "W": 40,
+      "Shelves": 5
+    },
+    {
+      "Id": "80x39x202",
+      "Finishes": [
+        "bianco",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 39,
+      "W": 80,
+      "Shelves": 5
+    },
+    {
+      "Id": "top-40x28x35",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 35,
+      "D": 28,
+      "W": 40,
+      "Shelves": 0
+    },
+    {
+      "Id": "top-80x28x35",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 35,
+      "D": 28,
+      "W": 80,
+      "Shelves": 0
+    },
+    {
+      "Id": "40x28x237-con-top",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 237,
+      "Extension": true,
+      "D": 28,
+      "W": 40,
+      "Shelves": 5
+    },
+    {
+      "Id": "80x28x237-con-top",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 237,
+      "Extension": true,
+      "D": 28,
+      "W": 80,
+      "Shelves": 5
+    },
+    {
+      "Id": "160x28x202-doppia",
+      "Units": 2,
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro"
+      ],
+      "H": 202,
+      "D": 28,
+      "W": 160,
+      "Shelves": 5
+    },
+    {
+      "Id": "oxberg-80x30x106-ante",
+      "Door": "solid",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 106,
+      "D": 30,
+      "W": 80,
+      "Shelves": 2
+    },
+    {
+      "Id": "oxberg-80x30x202-pannello-vetro",
+      "Door": "mixed",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 30,
+      "W": 80,
+      "Shelves": 5
+    },
+    {
+      "Id": "oxberg-160x30x202-vetro",
+      "W": 160,
+      "Door": "glass",
+      "Shelves": 5,
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "Units": 2,
+      "H": 202,
+      "D": 30
+    },
+    {
+      "Id": "80x39x237-con-top",
+      "Finishes": [
+        "bianco"
+      ],
+      "H": 237,
+      "Extension": true,
+      "D": 39,
+      "W": 80,
+      "Shelves": 5
+    },
+    {
+      "Id": "top-80x39x35",
+      "Finishes": [
+        "bianco"
+      ],
+      "H": 35,
+      "D": 39,
+      "W": 80,
+      "Shelves": 0
+    },
+    {
+      "Id": "240x28x106-tripla",
+      "Units": 3,
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro"
+      ],
+      "H": 106,
+      "D": 28,
+      "W": 240,
+      "Shelves": 2
+    },
+    {
+      "Id": "oxberg-40x30x106-anta",
+      "Door": "solid",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 106,
+      "D": 30,
+      "W": 40,
+      "Shelves": 2
+    },
+    {
+      "Id": "oxberg-40x30x202-anta",
+      "Door": "solid",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 30,
+      "W": 40,
+      "Shelves": 5
+    },
+    {
+      "Id": "oxberg-80x30x202-ante",
+      "Door": "solid",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 30,
+      "W": 80,
+      "Shelves": 5
+    },
+    {
+      "Id": "oxberg-40x30x202-vetro",
+      "Door": "glass",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro"
+      ],
+      "H": 202,
+      "D": 30,
+      "W": 40,
+      "Shelves": 5
+    },
+    {
+      "Id": "oxberg-80x30x202-vetro",
+      "Door": "glass",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 30,
+      "W": 80,
+      "Shelves": 5
+    },
+    {
+      "Id": "oxberg-40x30x202-pannello-vetro",
+      "Door": "mixed",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 30,
+      "W": 40,
+      "Shelves": 5
+    },
+    {
+      "Id": "oxberg-160x30x202-pannello-vetro",
+      "W": 160,
+      "Door": "mixed",
+      "Shelves": 5,
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "Units": 2,
+      "H": 202,
+      "D": 30
+    },
+    {
+      "Id": "oxberg-40x41x202-pannello-vetro",
+      "Door": "mixed",
+      "Finishes": [
+        "bianco",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 41,
+      "W": 40,
+      "Shelves": 5
+    },
+    {
+      "Id": "oxberg-80x41x202-vetro",
+      "Door": "glass",
+      "Finishes": [
+        "bianco",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 41,
+      "W": 80,
+      "Shelves": 5
+    },
+    {
+      "Id": "hogbo-40x30x106-vetro",
+      "Door": "hogbo",
+      "Finishes": [
+        "bianco",
+        "rovere-nero"
+      ],
+      "H": 106,
+      "D": 30,
+      "W": 40,
+      "Shelves": 2
+    },
+    {
+      "Id": "hogbo-40x30x202-vetro",
+      "Door": "hogbo",
+      "Finishes": [
+        "bianco",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 30,
+      "W": 40,
+      "Shelves": 5
+    },
+    {
+      "Id": "hogbo-80x30x202-vetro",
+      "Door": "hogbo",
+      "Finishes": [
+        "bianco",
+        "rovere-nero"
+      ],
+      "H": 202,
+      "D": 30,
+      "W": 80,
+      "Shelves": 5
+    },
+    {
+      "Id": "ripiano-36x26x1.8",
+      "ShelfOnly": "body",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 1.8,
+      "D": 26,
+      "W": 36
+    },
+    {
+      "Id": "ripiano-76x26x1.8",
+      "ShelfOnly": "body",
+      "Finishes": [
+        "bianco",
+        "rovere",
+        "noce",
+        "rovere-scuro",
+        "rovere-nero"
+      ],
+      "H": 1.8,
+      "D": 26,
+      "W": 76
+    },
+    {
+      "Id": "ripiano-vetro-36x26x0.5",
+      "ShelfOnly": "glass",
+      "Finishes": [
+        "bianco"
+      ],
+      "H": 0.5,
+      "D": 26,
+      "W": 36
+    },
+    {
+      "Id": "ripiano-vetro-76x26x0.5",
+      "ShelfOnly": "glass",
+      "Finishes": [
+        "bianco"
+      ],
+      "H": 0.5,
+      "D": 26,
+      "W": 76
+    }
+  ]
+}

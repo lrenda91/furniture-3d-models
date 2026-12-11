@@ -1,0 +1,11 @@
+{
+  "Series": "BOAXEL",
+  "Id": "boaxel",
+  "Kind": "shelves",
+  "D": 40,
+  "Category": "storage_furniture",
+  "W": 82,
+  "Material": "white",
+  "Shelves": 5,
+  "H": 201
+}

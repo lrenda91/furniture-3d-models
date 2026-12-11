@@ -1,0 +1,11 @@
+{
+  "Series": "IDASEN",
+  "Id": "idasen",
+  "Kind": "desk",
+  "D": 80,
+  "Category": "office",
+  "W": 160,
+  "Material": "metal",
+  "Drawers": 0,
+  "H": 75
+}

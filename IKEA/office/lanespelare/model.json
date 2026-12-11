@@ -1,0 +1,11 @@
+{
+  "Series": "LANESPELARE",
+  "Id": "lanespelare",
+  "Kind": "desk",
+  "D": 75,
+  "Category": "office",
+  "W": 140,
+  "Material": "metal",
+  "Drawers": 0,
+  "H": 75
+}

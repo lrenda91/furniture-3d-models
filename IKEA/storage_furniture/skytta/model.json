@@ -1,0 +1,12 @@
+{
+  "Series": "SKYTTA",
+  "Id": "skytta",
+  "Kind": "wardrobe",
+  "D": 60,
+  "Category": "storage_furniture",
+  "W": 180,
+  "Material": "glass",
+  "Shelves": 4,
+  "H": 236,
+  "Doors": 2
+}

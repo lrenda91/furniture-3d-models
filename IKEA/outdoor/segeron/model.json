@@ -1,0 +1,11 @@
+{
+  "Series": "SEGERON",
+  "Id": "segeron",
+  "Kind": "sofa",
+  "D": 85,
+  "Category": "outdoor",
+  "W": 200,
+  "Material": "metal",
+  "H": 78,
+  "Arms": true
+}

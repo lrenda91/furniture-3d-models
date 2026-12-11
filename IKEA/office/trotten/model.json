@@ -1,0 +1,11 @@
+{
+  "Series": "TROTTEN",
+  "Id": "trotten",
+  "Kind": "desk",
+  "D": 70,
+  "Category": "office",
+  "W": 120,
+  "Material": "white",
+  "Drawers": 0,
+  "H": 75
+}

@@ -1,0 +1,12 @@
+{
+  "Series": "KOLBJORN",
+  "Id": "kolbjorn",
+  "Kind": "cabinet",
+  "D": 35,
+  "Category": "outdoor",
+  "W": 80,
+  "Material": "metal",
+  "Shelves": 2,
+  "H": 80,
+  "Doors": 2
+}
