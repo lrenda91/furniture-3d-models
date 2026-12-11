@@ -68,6 +68,15 @@ and office furniture. Dimensions are indicative and do not cover every SKU, fini
 or configuration. These models complement, but do not replace, the detailed series
 catalogs.
 
+### Barker by Deghi
+
+The Barker table in `Deghi/tables_chairs/barker` has three static models for the
+160, 200 and 240 cm configurations. Its height, depth and extension sizes follow
+the product diagram. The crossed base and procedural oak finish are approximate;
+the sliding mechanism and internal storage are omitted. The product listing
+gives conflicting descriptions of the tabletop material. Deghi is the seller;
+the manufacturer is not established by the inspected page.
+
 ## Importing
 
 In Sweet Home 3D, choose **Furniture > Import furniture**, select a `.dae` file,
@@ -87,6 +96,9 @@ the shared engine in `_shared`.
 To add a provider, add its versioned folder and `generate.ps1`; the master will
 discover it automatically. Run an individual folder's `generate.ps1` to refresh
 only that provider.
+
+For the Deghi Barker table, run `Deghi/tables_chairs/barker/generate.ps1`.
+The IKEA master does not discover generators outside `IKEA`.
 
 ## Canonical metadata draft
 
@@ -114,6 +126,21 @@ The validator does not test URL reachability or decide which geometry can be
 created. Missing or unknown details remain valid metadata; the creation prompt
 should report limitations and create the supported geometry. DAE generation and
 migration of existing providers remain separate future work.
+
+## Model extraction agent
+
+Select **Model Extractor** in the VS Code agent picker and provide a manufacturer
+product or category URL. The workspace agent uses the integrated browser to
+inspect sources, records canonical metadata and source URLs, runs metadata
+validation, and then creates a separate PowerShell generator for supported models.
+It stops if the browser or requested page cannot be accessed and reports missing
+or uncertain details. The agent requires Node.js and the installed npm
+dependencies for metadata validation, plus Windows PowerShell 5.1 for generation.
+
+The agent and extraction skill are instructions, not a hard enforcement mechanism.
+Their availability and browser access in a particular VS Code session, as well as
+real-product extraction and output fidelity, still need verification on a product
+URL. Existing providers do not yet consume canonical metadata.
 
 Source information for existing catalogs may be incomplete or unavailable.
 Products, names, and marks belong to their respective owners; this repository is
