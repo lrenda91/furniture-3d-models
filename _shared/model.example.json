@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0.0",
+  "product": {
+    "id": "example-shelving",
+    "name": "Example shelving unit",
+    "manufacturer": "Example manufacturer",
+    "category": "bookcases_shelves",
+    "description": "Illustrative fictional data; URLs and measurements are not product evidence."
+  },
+  "sources": [
+    {
+      "id": "category-page",
+      "url": "https://example.com/catalog/shelving",
+      "kind": "category",
+      "accessedAt": "2026-01-01T12:00:00Z",
+      "status": "accessed",
+      "notes": "Illustrative placeholder, not a real scan."
+    },
+    {
+      "id": "product-page",
+      "url": "https://example.com/products/example-shelving",
+      "kind": "product",
+      "accessedAt": "2026-01-01T12:01:00Z",
+      "status": "accessed",
+      "parentSourceId": "category-page",
+      "notes": "Illustrative placeholder, not a real scan."
+    },
+    {
+      "id": "detail-image",
+      "url": "https://example.com/images/example-shelving-front.jpg",
+      "kind": "image",
+      "accessedAt": "2026-01-01T12:02:00Z",
+      "status": "accessed",
+      "parentSourceId": "product-page",
+      "notes": "Illustrative placeholder for a carousel image."
+    }
+  ],
+  "materials": [
+    {
+      "id": "white-panel",
+      "name": "White panel",
+      "type": "wood",
+      "color": [0.92, 0.92, 0.9, 1],
+      "texture": {
+        "kind": "procedural",
+        "recipe": "plain-v1",
+        "parameters": { "baseRgb": [235, 235, 230] }
+      }
+    }
+  ],
+  "variants": [
+    {
+      "id": "example-white",
+      "name": "White, 77 x 39 x 77 cm",
+      "sku": null,
+      "dimensions": { "unit": "mm", "width": 770, "height": 770, "depth": 390 },
+      "materialIds": ["white-panel"],
+      "geometry": {
+        "kind": "parametric",
+        "recipe": "shelving-grid-v1",
+        "parameters": { "columns": 2, "rows": 2, "panelThicknessMm": 38 }
+      },
+      "assessment": {
+        "status": "review",
+        "warnings": ["Panel thickness is inferred; the back and internal construction are not verified."]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "path": "/variants/0/dimensions",
+      "status": "observed",
+      "sourceIds": ["product-page"],
+      "notes": "Illustrative listing of external dimensions; not a real observation."
+    },
+    {
+      "path": "/variants/0/geometry/parameters/columns",
+      "status": "observed",
+      "sourceIds": ["detail-image"],
+      "notes": "Illustrative count from a front image; not a real observation."
+    },
+    {
+      "path": "/variants/0/geometry/parameters/panelThicknessMm",
+      "status": "inferred",
+      "sourceIds": ["detail-image"],
+      "notes": "Illustrative estimate from image proportions; not a measured value."
+    },
+    {
+      "path": "/variants/0/sku",
+      "status": "unknown",
+      "sourceIds": [],
+      "notes": "No SKU is provided in this fictional example."
+    }
+  ]
+}

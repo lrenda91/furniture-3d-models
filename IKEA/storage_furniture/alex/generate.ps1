@@ -5,7 +5,7 @@ param(
 $ErrorActionPreference = 'Stop'
 
 $ikeaRoot = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
-. (Join-Path $ikeaRoot '_shared/read-provider-json.ps1')
+. (Join-Path $ikeaRoot '../_shared/read-provider-json.ps1')
 $config = Read-ProviderJson (Join-Path $PSScriptRoot 'model.json')
 
 function Format-Number([double]$Value) {

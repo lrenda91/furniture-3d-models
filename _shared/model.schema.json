@@ -1,0 +1,261 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://example.org/furniture-3d-models/model.schema.json",
+  "title": "Canonical furniture model metadata",
+  "description": "Versioned inputs for extracting and eventually generating furniture models. Existing providers do not yet consume this format.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "product", "sources", "materials", "variants"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "manufacturer", "category"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" },
+        "name": { "$ref": "#/definitions/nonEmptyString" },
+        "manufacturer": { "$ref": "#/definitions/nonEmptyString" },
+        "category": { "$ref": "#/definitions/nonEmptyString" },
+        "description": { "type": "string" }
+      }
+    },
+    "sources": {
+      "description": "Every scanned URL, including unsuccessful and non-product pages. IDs must be unique.",
+      "type": "array",
+      "items": { "$ref": "#/definitions/source" }
+    },
+    "materials": {
+      "description": "Material IDs are referenced by variants and geometry components.",
+      "type": "array",
+      "items": { "$ref": "#/definitions/material" }
+    },
+    "variants": {
+      "description": "Explicit product variants, not an implicit Cartesian product. IDs must be unique.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/variant" }
+    },
+    "evidence": {
+      "description": "Claims reference values by JSON Pointer. IDs and pointers must resolve within this document.",
+      "type": "array",
+      "items": { "$ref": "#/definitions/evidence" }
+    }
+  },
+  "definitions": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+    "nonEmptyString": { "type": "string", "minLength": 1 },
+    "assetPath": {
+      "description": "Forward-slash path relative to the metadata file, without parent traversal.",
+      "type": "string",
+      "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(?:^|/)\\.\\.(?:/|$))[^\\\\]+$"
+    },
+    "vector3": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "positiveVector3": {
+      "type": "array",
+      "items": { "type": "number", "exclusiveMinimum": 0 },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "url", "kind", "accessedAt", "status"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" },
+        "url": { "type": "string", "format": "uri", "pattern": "^https?://" },
+        "kind": { "enum": ["product", "category", "image", "document", "other"] },
+        "accessedAt": { "type": "string", "format": "date-time" },
+        "status": { "enum": ["accessed", "blocked", "unavailable"] },
+        "parentSourceId": { "$ref": "#/definitions/id" },
+        "notes": { "type": "string" }
+      }
+    },
+    "material": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" },
+        "name": { "$ref": "#/definitions/nonEmptyString" },
+        "type": { "enum": ["wood", "metal", "fabric", "glass", "plastic", "other", "unknown"] },
+        "color": {
+          "description": "sRGB red, green, blue and opacity, each in the range 0 to 1.",
+          "type": "array",
+          "items": { "type": "number", "minimum": 0, "maximum": 1 },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "texture": {
+          "description": "Versioned source asset or deterministic procedural texture specification; generated textures are outputs.",
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["kind", "assetPath"],
+              "properties": {
+                "kind": { "const": "asset" },
+                "assetPath": { "$ref": "#/definitions/assetPath" }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["kind", "recipe", "parameters"],
+              "properties": {
+                "kind": { "const": "procedural" },
+                "recipe": { "$ref": "#/definitions/nonEmptyString" },
+                "parameters": { "type": "object" }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "variant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "dimensions", "materialIds", "geometry", "assessment"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" },
+        "name": { "$ref": "#/definitions/nonEmptyString" },
+        "sku": { "type": ["string", "null"] },
+        "dimensions": {
+          "description": "External dimensions in millimetres. Null means unknown, not zero.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["unit", "width", "height", "depth"],
+          "properties": {
+            "unit": { "const": "mm" },
+            "width": { "$ref": "#/definitions/nullablePositiveNumber" },
+            "height": { "$ref": "#/definitions/nullablePositiveNumber" },
+            "depth": { "$ref": "#/definitions/nullablePositiveNumber" }
+          }
+        },
+        "materialIds": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/definitions/id" }
+        },
+        "geometry": { "$ref": "#/definitions/geometry" },
+        "assessment": {
+          "description": "An extraction decision, not a guarantee of build readiness or accuracy.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "warnings"],
+          "properties": {
+            "status": { "enum": ["ready", "review", "blocked"] },
+            "warnings": { "type": "array", "items": { "$ref": "#/definitions/nonEmptyString" } }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "assessment": { "type": "object", "properties": { "status": { "const": "ready" } }, "required": ["status"] } }, "required": ["assessment"] },
+          "then": {
+            "properties": {
+              "dimensions": { "type": "object", "properties": { "width": { "type": "number" }, "height": { "type": "number" }, "depth": { "type": "number" } } },
+              "geometry": { "not": { "type": "object", "properties": { "kind": { "const": "unknown" } }, "required": ["kind"] } }
+            }
+          }
+        }
+      ]
+    },
+    "nullablePositiveNumber": {
+      "anyOf": [{ "type": "null" }, { "type": "number", "exclusiveMinimum": 0 }]
+    },
+    "geometry": {
+      "description": "Coordinates are millimetres, Y-up, with rotations in degrees. Recipe support is implementation-specific.",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "recipe", "parameters"],
+          "properties": {
+            "kind": { "const": "parametric" },
+            "recipe": { "$ref": "#/definitions/nonEmptyString" },
+            "parameters": { "type": "object" }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "components"],
+          "properties": {
+            "kind": { "const": "components" },
+            "components": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/component" } }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["kind", "reason"],
+          "properties": {
+            "kind": { "const": "unknown" },
+            "reason": { "$ref": "#/definitions/nonEmptyString" }
+          }
+        }
+      ]
+    },
+    "component": {
+      "description": "Each component is centered at its translation; per-face material keys are builder-defined.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "shape", "translation", "rotation", "materialId"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" },
+        "shape": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["kind", "size"],
+              "properties": {
+                "kind": { "enum": ["box", "cylinder"] },
+                "size": { "$ref": "#/definitions/positiveVector3" }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["kind", "assetPath"],
+              "properties": {
+                "kind": { "const": "mesh" },
+                "assetPath": { "$ref": "#/definitions/assetPath" }
+              }
+            }
+          ]
+        },
+        "translation": { "$ref": "#/definitions/vector3" },
+        "rotation": { "$ref": "#/definitions/vector3" },
+        "materialId": { "$ref": "#/definitions/id" },
+        "faceMaterialIds": {
+          "type": "object",
+          "additionalProperties": { "$ref": "#/definitions/id" }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "status", "sourceIds", "notes"],
+      "properties": {
+        "path": { "type": "string", "pattern": "^/" },
+        "status": { "enum": ["observed", "inferred", "unknown"] },
+        "sourceIds": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/definitions/id" } },
+        "notes": { "$ref": "#/definitions/nonEmptyString" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "status": { "const": "observed" } }, "required": ["status"] },
+          "then": { "properties": { "sourceIds": { "type": "array", "minItems": 1 } } }
+        }
+      ]
+    }
+  }
+}

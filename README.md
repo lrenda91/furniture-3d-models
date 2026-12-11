@@ -82,13 +82,29 @@ models. The master recursively discovers `generate.ps1` files, sorts them by pat
 and stops on the first error; it does not create provider folders. Every product or
 provider folder owns a `generate.ps1` and `model.json`; variant catalogs use JSON
 arrays for products, finishes, and combinations. Family-model JSON is rendered by
-the shared engine in `IKEA/_shared`.
+the shared engine in `_shared`.
 
 To add a provider, add its versioned folder and `generate.ps1`; the master will
 discover it automatically. Run an individual folder's `generate.ps1` to refresh
 only that provider.
 
-Product dimensions and finishes are based on the linked product listings and
-category pages recorded in each catalog's source notes. Products, names, and marks
-belong to their respective owners; this repository is an independent modeling
-project.
+## Canonical metadata draft
+
+`_shared/model.schema.json` defines the proposed version 1.0.0 canonical
+metadata format; `_shared/model.example.json` illustrates it with fictional
+data and placeholder URLs. Existing providers and generators do not yet consume
+this format. It records scanned URLs, explicit variants, dimensions in millimetres,
+materials, geometry, evidence, and extraction warnings. Mesh and texture asset
+paths are forward-slash paths relative to the metadata file and must refer to
+versioned inputs, not ignored generated outputs. Geometry uses millimetres and a
+Y-up coordinate system; rotations are in degrees. A `ready` variant must have
+known external dimensions and geometry, although that does not prove its accuracy.
+Recipe names and parameters are not yet implemented or standardized.
+
+JSON Schema checks the document structure, not whether IDs and evidence pointers
+resolve, assets exist, extraction claims are accurate, or a model can be built.
+Those checks and migration of existing providers remain future work.
+
+Source information for existing catalogs may be incomplete or unavailable.
+Products, names, and marks belong to their respective owners; this repository is
+an independent modeling project.

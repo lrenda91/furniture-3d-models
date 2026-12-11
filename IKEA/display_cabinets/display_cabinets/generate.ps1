@@ -6,7 +6,7 @@ $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
 
 $ikeaRoot = Split-Path (Split-Path $PSScriptRoot -Parent) -Parent
-. (Join-Path $ikeaRoot '_shared/read-provider-json.ps1')
+. (Join-Path $ikeaRoot '../_shared/read-provider-json.ps1')
 $config = Read-ProviderJson (Join-Path $PSScriptRoot 'model.json')
 $finishes = $config.finishes
 $catalog = $config.catalog
