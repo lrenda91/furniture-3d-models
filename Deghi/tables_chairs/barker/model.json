@@ -1,0 +1,131 @@
+{
+  "schemaVersion": "1.0.0",
+  "product": {
+    "id": "barker-brk-6rn",
+    "name": "Barker extendable dining table, rustic oak and black",
+    "manufacturer": "Unknown (sold by Deghi)",
+    "category": "tables_chairs",
+    "description": "A single table sold by Deghi, shown in three extension configurations. The source does not identify the manufacturer."
+  },
+  "sources": [
+    {
+      "id": "product",
+      "url": "https://www.deghi.it/tavolo-allungabile-160-240x90-cm-top-rustic-oak-con-gambe-in-metallo-nero-barker",
+      "kind": "product",
+      "accessedAt": "2026-12-11T11:37:01Z",
+      "status": "accessed",
+      "notes": "Product listing, characteristics and description; product code BRK-6RN."
+    },
+    {
+      "id": "image-main",
+      "url": "https://assets.deghi.it/_p/aft/webp/900/225593/tavolo-allungabile-160-240x90-cm-top-rustic-oak-con-gambe-in-metallo-nero-barker-1.webp",
+      "kind": "image",
+      "accessedAt": "2026-12-11T11:37:01Z",
+      "status": "accessed",
+      "parentSourceId": "product",
+      "notes": "Photograph of the table and crossed metal base."
+    },
+    {
+      "id": "image-edge",
+      "url": "https://assets.deghi.it/_p/aft/webp/900/225593/tavolo-allungabile-160-240x90-cm-top-rustic-oak-con-gambe-in-metallo-nero-barker-6.webp",
+      "kind": "image",
+      "accessedAt": "2026-12-11T11:37:01Z",
+      "status": "accessed",
+      "parentSourceId": "product",
+      "notes": "Close-up of the wood-look tabletop edge."
+    },
+    {
+      "id": "image-finish",
+      "url": "https://assets.deghi.it/_p/aft/webp/900/225593/tavolo-allungabile-160-240x90-cm-top-rustic-oak-con-gambe-in-metallo-nero-barker-7.webp",
+      "kind": "image",
+      "accessedAt": "2026-12-11T11:37:01Z",
+      "status": "accessed",
+      "parentSourceId": "product",
+      "notes": "Rustic oak finish close-up; generator uses an indicative procedural texture."
+    },
+    {
+      "id": "image-dimensions",
+      "url": "https://assets.deghi.it/_p/aft/webp/900/225593/tavolo-allungabile-160-240x90-cm-top-rustic-oak-con-gambe-in-metallo-nero-barker-8.webp",
+      "kind": "image",
+      "accessedAt": "2026-12-11T11:37:01Z",
+      "status": "accessed",
+      "parentSourceId": "product",
+      "notes": "Dimension diagram: 160 x 90 x 79.7 cm, 8.7 cm edge, 1.8 cm extension leaf, 133 x 66 cm base."
+    },
+    {
+      "id": "image-configurations",
+      "url": "https://assets.deghi.it/_p/aft/webp/900/225593/tavolo-allungabile-160-240x90-cm-top-rustic-oak-con-gambe-in-metallo-nero-barker-9.webp",
+      "kind": "image",
+      "accessedAt": "2026-12-11T11:37:01Z",
+      "status": "accessed",
+      "parentSourceId": "product",
+      "notes": "Diagram of the 160, 200 and 240 cm configurations."
+    }
+  ],
+  "materials": [
+    {
+      "id": "rustic-oak",
+      "name": "Rustic oak finish",
+      "type": "wood",
+      "color": [0.42, 0.35, 0.29, 1],
+      "texture": {
+        "kind": "procedural",
+        "recipe": "barker-oak-v1",
+        "parameters": { "baseRgb": [107, 89, 74], "size": 256 }
+      }
+    },
+    {
+      "id": "black-metal",
+      "name": "Black metal",
+      "type": "metal",
+      "color": [0.07, 0.07, 0.07, 1]
+    }
+  ],
+  "variants": [
+    {
+      "id": "closed-160",
+      "name": "Barker closed, 160 x 90 cm",
+      "sku": "BRK-6RN",
+      "dimensions": { "unit": "mm", "width": 1600, "height": 797, "depth": 900 },
+      "materialIds": ["rustic-oak", "black-metal"],
+      "geometry": {
+        "kind": "parametric",
+        "recipe": "deghi.barker.table.v1",
+        "customization": { "extensionLeaves": 0, "leafWidthMm": 400, "edgeHeightMm": 87, "leafThicknessMm": 18, "baseWidthMm": 1330, "baseDepthMm": 660, "legSectionMm": 55 }
+      }
+    },
+    {
+      "id": "extended-200",
+      "name": "Barker with one extension, 200 x 90 cm",
+      "sku": "BRK-6RN",
+      "dimensions": { "unit": "mm", "width": 2000, "height": 797, "depth": 900 },
+      "materialIds": ["rustic-oak", "black-metal"],
+      "geometry": {
+        "kind": "parametric",
+        "recipe": "deghi.barker.table.v1",
+        "customization": { "extensionLeaves": 1, "leafWidthMm": 400, "edgeHeightMm": 87, "leafThicknessMm": 18, "baseWidthMm": 1330, "baseDepthMm": 660, "legSectionMm": 55 }
+      }
+    },
+    {
+      "id": "extended-240",
+      "name": "Barker with two extensions, 240 x 90 cm",
+      "sku": "BRK-6RN",
+      "dimensions": { "unit": "mm", "width": 2400, "height": 797, "depth": 900 },
+      "materialIds": ["rustic-oak", "black-metal"],
+      "geometry": {
+        "kind": "parametric",
+        "recipe": "deghi.barker.table.v1",
+        "customization": { "extensionLeaves": 2, "leafWidthMm": 400, "edgeHeightMm": 87, "leafThicknessMm": 18, "baseWidthMm": 1330, "baseDepthMm": 660, "legSectionMm": 55 }
+      }
+    }
+  ],
+  "evidence": [
+    { "path": "/product/manufacturer", "status": "unknown", "sourceIds": ["product"], "notes": "Deghi is the seller; the listing does not establish the manufacturer." },
+    { "path": "/variants/0/dimensions", "status": "observed", "sourceIds": ["product", "image-dimensions"], "notes": "Closed dimensions include the 79.7 cm overall height shown in the diagram." },
+    { "path": "/variants/1/dimensions", "status": "observed", "sourceIds": ["image-dimensions", "image-configurations"], "notes": "The diagram shows 200 x 90 cm with one extension; height is from the closed table drawing." },
+    { "path": "/variants/2/dimensions", "status": "observed", "sourceIds": ["product", "image-dimensions", "image-configurations"], "notes": "The diagram shows 240 x 90 cm with two extensions; height is from the closed table drawing." },
+    { "path": "/variants/0/geometry/customization", "status": "inferred", "sourceIds": ["image-main", "image-dimensions"], "notes": "Dimensions follow the diagram. The 55 mm leg section and crossed-beam construction are visual approximations; joints, storage and extension mechanism are not modeled." },
+    { "path": "/materials/0", "status": "inferred", "sourceIds": ["product", "image-finish"], "notes": "The description says veneered MDF and the feature list says melamine-faced wood; core and finish are not independently verified. Color and procedural grain are indicative." },
+    { "path": "/materials/1", "status": "observed", "sourceIds": ["product", "image-main"], "notes": "Black metal legs as listed and shown; exact color and reflectance are approximate." }
+  ]
+}
